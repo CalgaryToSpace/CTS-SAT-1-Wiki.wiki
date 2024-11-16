@@ -6,5 +6,6 @@ These are the subsystems & their relevant subteams that affect the performance o
 
   * [[Solar Panels|Solar Panels]]
   * [[Deployment Switches|Deployment Switches]]
+
 ===== Subteams That Are Affected By It =====
 These are the subsystems & their relevant subteams that are affected by the performance of the Electrical Power System:
