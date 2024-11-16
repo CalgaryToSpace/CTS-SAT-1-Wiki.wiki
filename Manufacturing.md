@@ -37,6 +37,7 @@ Please note that the width and height of the material are other important factor
 | McMaster Link | Thickness (Inch) | Thickness (mm) |
 | --- | --- | --- |
 | [0.016"](https://www.mcmaster.com/products/metals/aluminum~/multipurpose-6061-aluminum-sheets-and-bars-7/shape~sheet-and-bar/thickness~3-16/thickness~0-1875/thickness~1-16/thickness~0-0625/thickness~16-mil/thickness~0-016/) | 0.016 | 0.4064 |
+| [0.025"](https://www.mcmaster.com/products/metals/aluminum~/multipurpose-6061-aluminum-sheets-and-bars-7/shape~sheet-and-bar/thickness~3-16/thickness~0-1875/thickness~1-16/thickness~0-0625/thickness~0-0250/thickness~0-025/) | 0.025 | 0.635|
 
 ## What's Been Manufactured 
 This is a list of things that have been manufactured. It is arranged by chronological completion date, with incomplete components being given a status. It also shows who manufactured the component.
