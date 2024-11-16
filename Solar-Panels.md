@@ -1,4 +1,4 @@
-====== The Solar Panels ======
+# The Solar Panels
 
 The Solar Panels are what power our satellite while it's in sunlight. The following are its respective GitHub Repos:
 
