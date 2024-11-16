@@ -14,25 +14,25 @@ CTS-SAT-1 is CalgaryToSpace's first satellite: a loaf-of-bread-sized 3U satellit
 ==== CTS-SAT-1 Subsystems ====
 The satellite has the following subsystems:
 
-  - [[electrical-software:onboard_computer_obc|Onboard Computer (OBC)]]
-  - [[electrical-software:electrical_power_system_eps|Electrical Power System (EPS)]]
-    - [[electrical-software:deployment_switches|Deployment Switches]]
-    - [[electrical-software:solar_panels|Solar Panels]]
+  - [[Onboard Computer (OBC)]]
+  - [[Electrical Power System (EPS)]]
+    - [[Deployment Switches]]
+    - [[Solar Panels]]
   - [[Attitude Determination and Control System]]
-  - [[electrical-software:gps|GPS]]
-  - [[communication:communications|Communications]] 
-  - [[structural:Frame]]
-  - [[electrical-software:Camera]]
-  - [[electrical-software:deployable_composite_lattice_boom|Deployable Composite Lattice Boom]]
-  - [[electrical-software:mini_plasma_imager|Mini Plasma Imager (MPI)]]
+  - [[GPS]]
+  - [[Communications]] 
+  - [[Frame]]
+  - [[Camera]]
+  - [[Deployable Composite Lattice Boom]]
+  - [[Mini Plasma Imager (MPI)]]
 
 ==== CTS-SAT-1 Progress Pages ====
 This is a list of pages that give progress updates for respective subteams, whether it be manufacturing progress, programming progress, launch specifications, etc. The individual pages may offer chronological updates, who's responsible for something, who has completed something, etc.
   - [[Manufacturing]] - Structural
-  - [[electrical-software:Programming]] - Software
+  - [[Programming]] - Software
   - [[Documenting Issues]] - Whole Team(?)
 
 ==== CTS-SAT-1 Miscellaneous Pages ====
 For easy navigation, these pages are listed right here.
-  - [[structural:thermal_modelling|Thermal Modelling]]
-  - [[structural:vibration_testing|Vibe Test]]
+  - [[Thermal Modelling]]
+  - [[Vibe Test]]
