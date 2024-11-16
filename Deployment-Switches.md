@@ -1,4 +1,4 @@
-===== Overview =====
+# Overview
 
 The idea of a Remove Before Flight (RBF), Apply Before Flight (ABF), or deployment switches is that when it is removed or applied, it either opens or closes a circuit. This circuit causes a signal, which causes the satellite to "know" whether it is in space. On a fully assembled satellite, the RBF is clearly marked, typically with a red tag. The launch provider will remove the tag just before launch, to either open or close the circuit. 
 
@@ -11,7 +11,7 @@ Photo credit: https://x.com/pa3weg/status/1059950348083912709
 
 
 
-===== Behaviour =====
+## Behaviour 
 
 When the deployment switches are **pressed**, the EPS "thinks" that the satellite is **not deployed**. When the switches are **not pressed**, the EPS "thinks" that the satellite is **deployed**. 
 
@@ -20,7 +20,7 @@ When the ABF connector is **present**, the EPS will be **on** and the OBC will *
 The RBF connector is located on the solar panels, and connected to the OBC. When the OBC turns on, it checks the GPIO pin for the signal telling it whether the RBF has been removed. If the RBF has been **removed**, the OBC **will begin** a 30 minute countdown to deploy the antenna. 
 
 
-===== Procedure =====
+## Procedure 
 
 As we assemble the satellite, we will make the following connections:
 	* The ABF connector to the ABF pin on the EPS
@@ -31,9 +31,9 @@ As we assemble the satellite, we will make the following connections:
 Once the satellite is assembled, as we are packaging it, we will use a case or some other 3D printed object to ensure the deployment switches are pressed during shipping. The deployment switches will not be pressed for a briefly as it is placed in launcher, but will be pressed again for launch. The RBF connector will be removed after the satellite is placed in the launcher. When the satellite is deployed, the deployment switches will not be pressed, the RBF will have been removed, and the ABF will have been applied, therefore the satellite will "know" that it is in space. 
 
 
-===== Electrical Implementation ===== 
+### Electrical Implementation 
 
-==== Deployment Switches ====
+## Deployment Switches 
 
 The deployment switches are model D2F-L3-D3 from Omron Electronics. They have three terminals, COM (common ground), NO (normally open), and NC (normally closed). 
 
