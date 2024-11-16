@@ -35,6 +35,7 @@ Please note that the width and height of the material are other important factor
 ==== Table 1 ====
 
 |McMaster Link| Thickness (Inch) | Thickness (mm)|
+
 | ([https://www.mcmaster.com/products/metals/aluminum~/multipurpose-6061-aluminum-sheets-and-bars-7/shape~sheet-and-bar/thickness~3-16/thickness~0-1875/thickness~1-16/thickness~0-0625/thickness~16-mil/thickness~0-016/|0.016"])	|0.016	|0.4064|
 |[[https://www.mcmaster.com/products/metals/aluminum~/multipurpose-6061-aluminum-sheets-and-bars-7/shape~sheet-and-bar/thickness~3-16/thickness~0-1875/thickness~1-16/thickness~0-0625/thickness~0-0250/thickness~0-025/|0.025"]]	|0.025	|0.635|
 |[[https://www.mcmaster.com/products/metals/aluminum~/multipurpose-6061-aluminum-sheets-and-bars-7/shape~sheet-and-bar/thickness~3-16/thickness~0-1875/thickness~1-16/thickness~0-0625/thickness~32-mil/thickness~0-0320/thickness~0-032/|0.032"]]	|0.032	|0.8128|
