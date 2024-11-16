@@ -2,7 +2,7 @@
 This is a list of the things we need to test:
   - Separation Switches (probably)
   - Solar Panels
-  - [[frame|The Frame]]
+  - [[structural:frame|Frame]]
   - [[electrical-software:onboard_computer_obc|The Onboard Computer]]
   - [[electrical-software:deployable_composite_lattice_boom]]
   - Burnwire (part of the Boom, iirc)
