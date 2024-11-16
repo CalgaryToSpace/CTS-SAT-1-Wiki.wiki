@@ -32,7 +32,7 @@ You might be also wondering why we do not choose 11/16” thickness material. If
 Please note that the width and height of the material are other important factors. However, those are much easier to control even if you have oversized stock. If the stock's width and height are oversized, they can be easily trimmed down using tools like a bandsaw or waterjet cutter, which are standard equipment in most student shops. Waterjets, for example, can cut through a variety of materials and thicknesses with high precision, making them ideal for initial stock preparation. However, waterjet can only control the height and width of the material and cannot control the material thickness. Reducing width and height with these methods is typically faster and less expensive than working with a non-standard thickness, which might require extensive machining or special ordering.
 
 
-## Table 1
+## Parts Table
 
 | McMaster Link | Thickness (Inch) | Thickness (mm) |
 | --- | --- | --- |
