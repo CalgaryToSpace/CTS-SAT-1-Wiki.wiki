@@ -9,7 +9,7 @@ The Solar Panels are what power our satellite while it's in sunlight. The follow
 
 The EPS uses maximum power point tracking (MPPT) to operate the solar panels at their maximum power point. The maximum power point is determined by a P-V (power-voltage) graph. 
 ![alt](https://www.mouser.ca/images/microsites/solar-mppt-fig01.png)
-![Example of a P-V graph with the Maximum Power Point (MPP) labelled](https://www.mouser.ca/images/microsites/solar-mppt-fig01.png)
+![Example of a P-V graph with the Maximum Power Point (MPP) labelled](https://raw.githubusercontent.com/CalgaryToSpace/CTS-SAT-1-Wiki/refs/heads/main/mppt-ex.png)
 
 Photo credit: https://www.mouser.ca/applications/solar-panel-power-tracking/
 
