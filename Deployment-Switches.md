@@ -2,7 +2,7 @@
 
 The idea of a Remove Before Flight (RBF), Apply Before Flight (ABF), or deployment switches is that when it is removed or applied, it either opens or closes a circuit. This circuit causes a signal, which causes the satellite to "know" whether it is in space. On a fully assembled satellite, the RBF is clearly marked, typically with a red tag. The launch provider will remove the tag just before launch, to either open or close the circuit. 
 
-{{rbf-example.jpg?200 |Example of an assembled satellite with RBF tags}}
+![Example of an assembled satellite with RBF tags](https://raw.githubusercontent.com/CalgaryToSpace/CTS-SAT-1-Wiki/refs/heads/main/rbf-example.jpg)
 
 This is important for CTS-SAT-1 because we need to make sure that the antenna is not deployed too soon after launch. In order to do this, the satellite is equipped with Apply Before Flight (ABF) switches on the EPS, Remove Before Flight (RBF) switches on the custom of the shelf (COTS) solar panel, and deployment switches, located on the outside of the satellite and implemented electrically with the EPS. 
 
@@ -37,7 +37,7 @@ Once the satellite is assembled, as we are packaging it, we will use a case or s
 
 The deployment switches are model D2F-L3-D3 from Omron Electronics. They have three terminals, COM (common ground), NO (normally open), and NC (normally closed). 
 
-{{ electrical-software:sep-sw-schem.jpg?250|Schematic of separation switches}}
+![Schematic of separation switches](https://raw.githubusercontent.com/CalgaryToSpace/CTS-SAT-1-Wiki/refs/heads/main/sep-sw-schem.jpg)
 
 When the satellite is deployed, the switch is **closed** electrically and **not pressed** physically. Therefore, the switch is configured to be **normally closed (NC)**. This means that we will connect the SEP_SW connector on the EPS to NC. There will be a connection between NC and COM. The NO terminals on the switches will be unused. 
 
@@ -45,24 +45,24 @@ To have redundancy in the deployment sensing, we have four deployment switches. 
 !SEP3 will be unused in our satellite. Two switches will be connected to the !SEP1 pin, and two will be connected to 
 !SEP2. 
 
-{{electrical-software:sep-switch-to-j8.jpg |Connections between separation switches and J8 connector}}
+![Connections between separation switches and J8 connector](https://raw.githubusercontent.com/CalgaryToSpace/CTS-SAT-1-Wiki/refs/heads/main/sep-switch-to-j8.jpg)
 ==== RBF ====
 
 The RBF on the solar panel is implemented with one connector on the back side and two connectors on the front side. Each of the front side connectors works as one RBF pin. The RBF on the solar panel uses a normally open (NO) configuration. The RBF tag shorts the NO RBF pin with the COM pin. CTS-SAT-1 will only use one of these pins. We will use one of the general purpose LEDs on the OBC to display the state of the RBF pin so that we can see the countdown to antenna deployment. 
 
-{{rbf-front-back.jpg |Front and back connectors on solar panel}}  
+![Front and back connectors on solar panel](https://raw.githubusercontent.com/CalgaryToSpace/CTS-SAT-1-Wiki/refs/heads/main/rbf-front-back.jpg) 
 
 The RBF connects to the OBC through the connector on the back side of the solar panel and connector J15 on the OBC. The pins for RBF 2 on the solar panel connector will not be used. The COM RBF1 on the solar panel connector will be connected to the ground pin on J15, which is pin 2. The NO RBF1 on the solar panel connector will be connected to the RBF1 pin on J15, which is pin 3. 
 
-{{ obc-solar-panel.jpg|Connections between solar panel and OBC}}
+![Connections between solar panel and OBC](https://raw.githubusercontent.com/CalgaryToSpace/CTS-SAT-1-Wiki/refs/heads/main/obc-solar-panel.jpg)
 
 On our OBC, we can make the RBF pin active low enable by removing R81 and R82, or active high by removing R79 and R80. Active high means that the pin gets a signal when it is at a high voltage. Active low means that the pin gets a signal when it is at low voltage. In our case, high voltage is 3.3V and low voltage is 0V.
 
-{{j15-connector-schem.png? |Schematic of J15 connector on OBC}}
+![Schematic of J15 connector on OBC](https://raw.githubusercontent.com/CalgaryToSpace/CTS-SAT-1-Wiki/refs/heads/main/j15-connector-schem.png)
 
 How does this work? Say we remove R81 and R82. When the voltage is **low** at the RBF pin, there is a complete circuit, therefore, current flows and the RBF pin **gets a signal**. When the voltage is **high** at the RBF pin, no current flows, so the pin **does not get a signal**. 
 
-{{ j15-res-removed.jpg|J15 connector with R81 and R82 removed}}
+![J15 connector with R81 and R82 removed](https://raw.githubusercontent.com/CalgaryToSpace/CTS-SAT-1-Wiki/refs/heads/main/j15-res-removed.jpg)
 
 We decided on an active low enable, so we will not populate R81 or R82 when we bring up the OBC. Active low is more typically used in this application. One potential reason for this is that it is easier to manage which voltage domain the signal uses - a "high" voltage could be 3.3V or 5V while a low is 0V.  
 
