@@ -18,7 +18,7 @@ The satellite has the following subsystems:
   - [[electrical-software:electrical_power_system_eps|Electrical Power System (EPS)]]
     - [[electrical-software:deployment_switches|Deployment Switches]]
     - [[electrical-software:solar_panels|Solar Panels]]
-  - [[aodcs:Attitude Determination and Control System]]
+  - [[Attitude Determination and Control System]]
   - [[electrical-software:gps|GPS]]
   - [[communication:communications|Communications]] 
   - [[structural:Frame]]
