@@ -1,7 +1,7 @@
-====== The Frame ======
+# The Frame 
 The Frame is what houses the satellite's internal components. It is designed to integrate's all required sub-systems and adheres to SpaceX's structural launch requirements. Details of its design, manufacture, verification and validation are listed below. This document was written in reference to CTS-SAT-1, also called FrontierSat. Throughout this document it will be referred to as SAT1. 
 
-===== Subteams That Affect It =====
+## Subteams That Affect It 
 All subteams affect the frame, all subteams require the frame to house their components adequately so that they may be used effectively. How subsystems work will not be described in detail. How they must be installed is described in detail, and references to appropriate documents are listed below.
 
 **Attitude Determination and Control System (ADCS)**
@@ -37,5 +37,5 @@ The EPS of SAT1 is an ISISpace ICEPS2 daughterboard and a battery pack. Both the
 **Mini-Plasma Imager**
 
  
-===== Subteams That Are Affected By It =====
+## Subteams That Are Affected By It
 These are the subsystems & their relevant subteamss that are affected by the performance of the Frame:
