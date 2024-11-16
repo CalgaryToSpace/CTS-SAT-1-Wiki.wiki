@@ -1,17 +1,17 @@
-====== Welcome to the CalgaryToSpace Wiki ======
+# Welcome to the CalgaryToSpace CTS-SAT-1 Wiki!
 
 
 The design of CalgaryToSpace's satellite, FrontierSat (aka CTS-SAT-1), will be documented in this wiki.
 
-===== Significant Links =====
+## Significant Links
 
   * CalgaryToSpace GitHub: https://github.com/CalgaryToSpace/
   * CalgaryToSpace Main Website: https://calgarytospace.ca/
 
-===== CTS-SAT-1 Description & Subsystems =====
+### CTS-SAT-1 Description & Subsystems =====
 CTS-SAT-1 is CalgaryToSpace's first satellite: a loaf-of-bread-sized 3U satellite. It is a tech demonstration/research satellite, which is home to the Mini Plasma Imager (MPI) and Deployable Composite Latice Boom (DCLB) experiments, both developed by researchers at the University of Calgary.
 
-==== CTS-SAT-1 Subsystems ====
+#### CTS-SAT-1 Subsystems ====
 The satellite has the following subsystems:
 
   - [[Onboard Computer (OBC)]]
