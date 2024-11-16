@@ -46,7 +46,7 @@ To have redundancy in the deployment sensing, we have four deployment switches. 
 !SEP2. 
 
 ![Connections between separation switches and J8 connector](https://raw.githubusercontent.com/CalgaryToSpace/CTS-SAT-1-Wiki/refs/heads/main/sep-switch-to-j8.jpg)
-==== RBF ====
+### RBF 
 
 The RBF on the solar panel is implemented with one connector on the back side and two connectors on the front side. Each of the front side connectors works as one RBF pin. The RBF on the solar panel uses a normally open (NO) configuration. The RBF tag shorts the NO RBF pin with the COM pin. CTS-SAT-1 will only use one of these pins. We will use one of the general purpose LEDs on the OBC to display the state of the RBF pin so that we can see the countdown to antenna deployment. 
 
