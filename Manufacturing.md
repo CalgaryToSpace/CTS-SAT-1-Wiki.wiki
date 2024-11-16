@@ -1,13 +1,14 @@
-====== Manufacturing ======
+# Manufacturing
+
 This page is primarily for Structural's usage. It's to help new members know what training they need to do to be able to manufacture, along with a list of purposefully-manufactured (not member-training pieces to prove their readiness) parts.
 
-===== What Newbies Need To Train =====
+## What Newbies Need To Train 
 This is a list of the parts new structural members need to prove they can make before being freely allowed to manufacture things for the subteam.
   - Part number 1
   - Part number 2
   - Part number 3
 
-===== How to start manufacturing your part =====
+## How to start manufacturing your part 
   - Choose the thickness material.
 First things, please note choosing the right thickness material will save time and cost in manufacturing. Even if you are a student and have free access to machine shop/material, your time is also considered as money.
 
@@ -88,12 +89,12 @@ Please note that the width and height of the material are other important factor
 |[[https://www.mcmaster.com/products/metals/aluminum~/multipurpose-6061-aluminum-sheets-and-bars-7/shape~sheet-and-bar/thickness~3-16/thickness~0-1875/thickness~1-16/thickness~0-0625/thickness~25-000-mm/thickness~25-mm/|25 mm]]	|	 | |
 
 
-===== What's Been Manufactured =====
+## What's Been Manufactured 
 This is a list of things that have been manufactured. It is arranged by chronological completion date, with incomplete components being given a status. It also shows who manufactured the component.
   - This is the first completed part. It was completed on MM/DD/YYYY. It was made by XYZ.
   - This is the second completed part. It was completed on MM/DD/YYYY. It was made by ABC.
   - This is the third part. It is incomplete, & is currently (some status, TBD by Software?). It is being worked on by DEF. It affects the <following subsystem/following subteam>
-===== CTS-SAT-1 Fastener Selection Process =====
+### CTS-SAT-1 Fastener Selection Process 
 
 The CTS-SAT-1 frame primarily uses 316 Stainless Steel Socket Head Fasteners (M2.5 x 0.45) 6 - 12mm in length.\\ 
 M2 316 Stainless Steel Countersunk Philips fasteners are used for mounting the deployment switches.\\
