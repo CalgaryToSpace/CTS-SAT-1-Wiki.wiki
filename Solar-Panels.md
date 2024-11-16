@@ -15,6 +15,6 @@ Photo credit: https://www.mouser.ca/applications/solar-panel-power-tracking/
 
 Each COTS solar panel has two power connectors, each with a power pin and a ground pin (4 pins total). They each connect to an 8-pin MPPT connector on the EPS. To facilitate connection, each wire from the solar panel connector will diverge into two wires. 
 
-{{eps-solar-panel.jpg| Connections between solar panel and EPS}}
+![Connections between solar panel and EPS](https://raw.githubusercontent.com/CalgaryToSpace/CTS-SAT-1-Wiki/refs/heads/main/eps-solar-panel.jpg)
  
 As of September 2024, further consideration is needed to ensure the our in-house solar panels and our COTS solar panels can connect to the EPS.
