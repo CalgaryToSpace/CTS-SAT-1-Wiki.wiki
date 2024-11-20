@@ -1,4 +1,4 @@
-# The Frame 
+# The Frame
 The Frame is what houses the satellite's internal components. It is designed to integrate's all required sub-systems and adheres to SpaceX's structural launch requirements. Details of its design, manufacture, verification and validation are listed below. This document was written in reference to CTS-SAT-1, also called FrontierSat. Throughout this document it will be referred to as SAT1. 
 
 ## Subteams That Affect It 
@@ -34,8 +34,41 @@ The OBC controls everything in the SAT. It must be connected to most systems of 
 
 The EPS of SAT1 is an ISISpace ICEPS2 daughterboard and a battery pack. Both the daughterboard and battery pack should ideally be close to each other since they are are wired together. All solar panels are connected to the EPS, so having it central to the SAT is best to reduce wiring. Both the daughterboard and battery pack adhere to the PC-104 mechanical standard.
 
-**Mini-Plasma Imager**
+**Mini-Plasma Imager (MPI)**
+The MPI is our main scientific payload for CTS-SAT1. It was developed by Dr. Burchill at UofC. The main constraints of the MPI are the its frontal slit must be exposed and pointing in the opposite direction of the SAT's velocity. This is so that it can record energy from ions in the atmosphere and measure their energy. The MPI's main analyzer must be electrically grounded from the rest of the SAT to not interfere with measurements of the MPI. To create this grounding, the MPI uses PEEK fasteners and sheets on critical surfaces to prevent metal to metal contact with sensitive components. 
 
+**Deployable Composite Lattice Boom**
+The DCLB (herein referred to as the "Boom") was developed at UofC by Dr. Nick Elderfield. It is a continuous carbon fiber 3D printed boom which uncoils from the SAT. A picture will be taken of the boom with the piCam camera to ensure it was properly deployed. The Boom is held in a coiled state with the use of a small dyneema chord. A nichrome wire runs along this, when a voltage is applied the dyneema wire is burned through and the Boom is released. 
+
+**Camera**
+To take pictures of the Boom, the SAT has a SkyFoxLabs piCam mounted directly above. The camera must be mounted correctly to the frame, and is using aluminum standoffs. The camera is our main optical payload on the SAT, thus it is the main reason that off gassing is a concern.
  
-## Subteams That Are Affected By It
-These are the subsystems & their relevant subteamss that are affected by the performance of the Frame:
+## Subteams That Are Affected By It 
+
+All sub-teams are affected by the frame, as is stated in the previous section, performance of all sub-team's components are dependent on where they sit within the main structure of the SAT.
+
+## Design Methodology
+
+A CubeSat's frame achieves two main functions:
+
+1 - Adhere to all dimensional standards set by CalPoly standards and/or Launch Provider(LP)
+
+a) Dependent on if LP is selected, if not default is to use CalPoly standards rev 14.1: [[https://static1.squarespace.com/static/5418c831e4b0fa4ecac1bacd/t/62193b7fc9e72e0053f00910/1645820809779/CDS+REV14_1+2022-02-09.pdf]]
+    
+2 - House all components of the SAT so that they can perform optimally.
+
+a) All components properly located within frame. Including all electrical and other specific requirements.
+b) All components are in the correct temperature range throughout flight.
+
+3 - Protect all components from the harsh environment of a rocket launch.
+
+a) At a minimum, frame adheres to random vibration standards set by LP.
+b) Optimally, frame is also tested with sine burst, shock test and quasi-static vibration test.
+ 
+## Current Design 
+
+
+## Previous Iterations 
+
+
+## Lessons Learned 
