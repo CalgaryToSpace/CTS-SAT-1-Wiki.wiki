@@ -1,8 +1,8 @@
-==== Vibration Testing ====
+# Vibration Testing
 This is a list of the things we need to test:
   - Separation Switches (probably)
-  - Solar Panels
-  - [[structural:Frame]]
+  - [[Solar Panels]]
+  - [[Frame]]
   - [[Onboard Computer (OBC)]]
   - [[Deployable Composite Lattice Boom]]
   - Burnwire (part of the Boom, iirc)
