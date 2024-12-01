@@ -8,9 +8,27 @@ This is a list of the parts new structural members need to prove they can make b
   - Part number 2
   - Part number 3
 
-## How to start manufacturing your part 
+## CTS-SAT-1 Fastener Selection Process 
 
-### 1. Select Material
+The CTS-SAT-1 frame primarily uses 316 Stainless Steel Socket Head Fasteners (M2.5 x 0.45) 6 - 12mm in length.\\ 
+M2 316 Stainless Steel Countersunk Philips fasteners are used for mounting the deployment switches.\\
+M3 316 Stainless Steel threaded Rod is used for securing the PC104 Main Stack as 3.2mm is the default PCB hole size.\\ Aluminum spacers go in between the PCBs.\\ 
+Aluminum Standoffs are used to secure the PiCam.
+
+Selection considerations:
+In our research of the fasteners other cubesats have used 18-8(AKA 304) Stainless Steel Socket Head or Flat Head (Countersunk) are the most common. M2.5 seems to be the most standard size. Torx or Hex drivers. Torx is preferred as it strips less easily but there are less sizes/types of fasteners available that use Torx.
+
+Coated Fasteners such as galvanized steel are not generally allowed in the design specs.  
+
+We choose to use 316 instead of 18-8 because it is less magnetic than 18-8 with similar/better mechanical properties and minimal cost difference.
+
+We used hex head drives as Torx was not available in 316 for the sizes we needed.
+
+We went with socket heads primarily to simplify manufacturing by avoiding countersinking which also wasn't possible in some locations due to the thickness of the sheet metal we were using. Button head fasteners would also be acceptable but they are harder to handle during assembly.
+
+Stainless Steel Helicoil inserts may be be used to increase thread strength and reduce the chances of aluminum threads becoming deformed from repeated use.
+
+## Select Material
 
 Before diving into the manufacturing phase, it is critical to engage with the design prime of the satellite frame early in the project. This collaboration will:
 
@@ -34,11 +52,13 @@ When choosing material for a satellite frame, there are multiple factors you mig
 
 CTS-SAT1 frame is manufactured by using Al 5052 (two side panels) and Al 7075 (others). Specifically, because of the small holes tapped to M2.5 and 4-40, Al 7075 is a better choice than Al 6061. Al7050 has higher tensile strength and hardness compared to Al6061. This makes it less chance of stripping when tightening those small screws. This is especially important when there is a higher likelihood of disassembling and reassembling the parts.
 
-### 2. Choose the right thickness of the material
+## How to start manufacturing your part 
+
+### 1. Choose the right thickness of the material
 
 First things, please note choosing the right thickness material will save time and cost in manufacturing. Even if you are a student and have free access to machine shop/material, your time is also considered as money.
 
-Based on the design of your satellite, go to the McMaster website to determine the size/thickness of materials commonly used in the industry. For example, if the designed part has a thickness of **15mm**, you can choose 5/8” (15.88mm) or 3/4” (19.05mm) material. Unfortunately, a lot of satellite organizations use metric dimensions while many materials in Canada use imperial units. Please use table ## as a reference when you check the material thickness in McMaster.  It shows in both inch and mm units. 
+Based on the design of your satellite, go to the McMaster website to determine the size/thickness of materials commonly used in the industry. For example, if the designed part has a thickness of **15mm**, you can choose 5/8” (15.88mm) or 3/4” (19.05mm) material. Unfortunately, a lot of satellite organizations use metric dimensions while many materials in Canada use imperial units. Please use table 1 as a reference when you check the material thickness in McMaster.  It shows in both inch and mm units. 
 
 It depends on your design to choose between 5/8” (15.88mm) or 3/4” (19.05mm) material.  Let's say your stock is already in the exact size of your designed part and you do not care about the surface finish of the part, you might want to select 5/8” material. However, if your stock is oversized and the surface finish needs to be flush since it mates with other parts, you might want to choose 3/4" material. The reason is you need some extra material thickness to clump material on a machine device. 
 
@@ -57,8 +77,8 @@ You might be also wondering why we do not choose 11/16” thickness material. If
 
 Please note that the width and height of the material are other important factors. However, those are much easier to control even if you have oversized stock. If the stock's width and height are oversized, they can be easily trimmed down using tools like a bandsaw or waterjet cutter, which are standard equipment in most student shops. Waterjets, for example, can cut through a variety of materials and thicknesses with high precision, making them ideal for initial stock preparation. However, waterjet can only control the height and width of the material and cannot control the material thickness. Reducing width and height with these methods is typically faster and less expensive than working with a non-standard thickness, which might require extensive machining or special ordering.
 
-
-## Parts Table
+***
+**Table 1: Material Thickness Reference (Al6061, McMaster)**
 
 | McMaster Link | Thickness (Inch) | Thickness (mm) |
 | --- | --- | --- |
@@ -115,6 +135,7 @@ Please note that the width and height of the material are other important factor
 | [10 mm](https://www.mcmaster.com/products/metals/aluminum~/multipurpose-6061-aluminum-sheets-and-bars-7/shape~sheet-and-bar/thickness~3-16/thickness~0-1875/thickness~1-16/thickness~0-0625/thickness~10-000-mm/thickness~10-mm/) |  |  |
 | [20 mm](https://www.mcmaster.com/products/metals/aluminum~/multipurpose-6061-aluminum-sheets-and-bars-7/shape~sheet-and-bar/thickness~3-16/thickness~0-1875/thickness~1-16/thickness~0-0625/thickness~20-000-mm/thickness~20-mm/) |  |  |
 | [25 mm](https://www.mcmaster.com/products/metals/aluminum~/multipurpose-6061-aluminum-sheets-and-bars-7/shape~sheet-and-bar/thickness~3-16/thickness~0-1875/thickness~1-16/thickness~0-0625/thickness~25-000-mm/thickness~25-mm/) |  |  |
+***
 
 ## What's Been Manufactured 
 This is a list of things that have been manufactured. It is arranged by chronological completion date, with incomplete components being given a status. It also shows who manufactured the component.
