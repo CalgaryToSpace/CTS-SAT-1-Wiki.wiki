@@ -1,0 +1,1 @@
+Yes, because it was funny enough to get its own.
