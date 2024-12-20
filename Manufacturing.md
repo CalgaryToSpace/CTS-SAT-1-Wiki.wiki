@@ -46,9 +46,7 @@ When choosing material for a satellite frame, there are multiple factors you mig
 
 CTS-SAT1 frame is manufactured by using Al 5052 (two side panels) and Al 7075 (others). Specifically, because of the small holes tapped to M2.5 and 4-40, Al 7075 is a better choice than Al 6061. Al7050 has higher tensile strength and hardness compared to Al6061. This makes it less chance of stripping when tightening those small screws. This is especially important when there is a higher likelihood of disassembling and reassembling the parts.
 
-## How to start manufacturing your part 
-
-### 1. Choose the right thickness of the material
+## Material Thickness Selection for Stock
 
 First things, please note choosing the right thickness material will save time and cost in manufacturing. Even if you are a student and have free access to machine shop/material, your time is also considered as money.
 
@@ -130,6 +128,9 @@ Please note that the width and height of the material are other important factor
 | [20 mm](https://www.mcmaster.com/products/metals/aluminum~/multipurpose-6061-aluminum-sheets-and-bars-7/shape~sheet-and-bar/thickness~3-16/thickness~0-1875/thickness~1-16/thickness~0-0625/thickness~20-000-mm/thickness~20-mm/) |  |  |
 | [25 mm](https://www.mcmaster.com/products/metals/aluminum~/multipurpose-6061-aluminum-sheets-and-bars-7/shape~sheet-and-bar/thickness~3-16/thickness~0-1875/thickness~1-16/thickness~0-0625/thickness~25-000-mm/thickness~25-mm/) |  |  |
 ***
+
+## Additiona Information for CalgaryToSpace Members
+Please check this document in CalgaryToSpace Google Drive for the training you need to complete at the University of Calgary in order to gain access to manufacturing equipment: **_"Manufactuing Tips for CalgaryToSpace Memebrs"_**
 
 ## What's Been Manufactured 
 This is a list of things that have been manufactured. It is arranged by chronological completion date, with incomplete components being given a status. It also shows who manufactured the component.
