@@ -2,7 +2,7 @@
 
 This page is primarily for Structural's usage. It's to help new members know what training they need to do to be able to manufacture, along with a list of purposefully-manufactured (not member-training pieces to prove their readiness) parts.
 
-## CTS-SAT-1 Fastener Selection Process 
+## Fastener Selection
 
 The CTS-SAT-1 frame primarily uses 316 Stainless Steel Socket Head Fasteners (M2.5 x 0.45) 6 - 12mm in length.\\ 
 M2 316 Stainless Steel Countersunk Philips fasteners are used for mounting the deployment switches.\\
@@ -22,7 +22,7 @@ We went with socket heads primarily to simplify manufacturing by avoiding counte
 
 Stainless Steel Helicoil inserts may be be used to increase thread strength and reduce the chances of aluminum threads becoming deformed from repeated use.
 
-## Select Material
+## Material Selection
 
 Before diving into the manufacturing phase, it is critical to engage with the design prime of the satellite frame early in the project. This collaboration will:
 
@@ -135,6 +135,7 @@ Please note that the width and height of the material are other important factor
 This is a list of things that have been manufactured. It is arranged by chronological completion date, with incomplete components being given a status. It also shows who manufactured the component.
 
 ### First Frame (May 2023, Yuki.Z)
+![image](https://github.com/user-attachments/assets/ef2113a1-289f-4da6-8291-64d204ce1164)
 
 * Machine Used: Waterjet, Manual Mill
 * Material: Aluminum 6061
@@ -143,6 +144,7 @@ This is a list of things that have been manufactured. It is arranged by chronolo
 This frame was designed and manufactured to prepare for our first vibration test at the David Florida Laboratory (DFL) in Ottawa, ON. DFL was operated by the Canadian Space Agency (CSA) and was a key facility for spacecraft assembly and testing. This marked our very first opportunity to be involved in the manufacturing process and participate in a vibration test.
 
 ### Testing P-POD / Deployer (January 2024, Yuki.Z)
+![image](https://github.com/user-attachments/assets/6b0c85d4-590f-4956-8811-22917b4b9489)
 
 * Machined Used: Waterjet, CNC (TM-2P &, Hass Automation)
 * Material: Aluminum 6061
@@ -153,8 +155,11 @@ This frame was designed and manufactured to prepare for our first vibration test
 This testing P-POD was manufactured to test the fit of our designed satellite and function as a fixture during the vibration test conducted in Calgary, AB, in September 2024. This opportunity allowed us to enhance our manufacturing skills and prepare for the production of our flight frame.
 
 ### Flight Model Frame - Plate (April 2024, Yuki.Z)
+![image](https://github.com/user-attachments/assets/cb00f4f7-107a-4663-b144-513c470efa52)
 
 ### Flight Model Frame - Side Panels (2024, SendCutSend)
+![image](https://github.com/user-attachments/assets/6ce62c1e-8fd1-4674-bc53-7ab97c8a224d)
 
-## What Newbies Need To Know
-This is a list of the parts new structural members need to prove they can make before being freely allowed to manufacture things for the subteam.
+### Sub Flight Model Frame - Assembled
+![image](https://github.com/user-attachments/assets/3df3af70-abda-492c-8886-cf44dfbfacde)
+
