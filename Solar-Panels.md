@@ -19,4 +19,3 @@ Each COTS solar panel has two power connectors, each with a power pin and a grou
  
 As of September 2024, further consideration is needed to ensure the our in-house solar panels and our COTS solar panels can connect to the EPS.
 
-fdsfsdfsdf
