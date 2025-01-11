@@ -22,3 +22,7 @@ As of September 2024, further consideration is needed to ensure the our in-house
 ===== 1.25 U Solar Panels ===== 
 
 The schematic shown below represents the 1.25 U Panels, designed using KiCad. 
+
+![1.25 U Schematic](https://raw.githubusercontent.com/CalgaryToSpace/CTS-SAT-1-Wiki/refs/heads/main/1.25U.png)
+
+
