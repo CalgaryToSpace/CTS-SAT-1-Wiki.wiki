@@ -18,3 +18,5 @@ Each COTS solar panel has two power connectors, each with a power pin and a grou
 ![Connections between solar panel and EPS](https://raw.githubusercontent.com/CalgaryToSpace/CTS-SAT-1-Wiki/refs/heads/main/eps-solar-panel.jpg)
  
 As of September 2024, further consideration is needed to ensure the our in-house solar panels and our COTS solar panels can connect to the EPS.
+
+fdsfsdfsdf
