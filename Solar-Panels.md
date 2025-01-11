@@ -21,8 +21,34 @@ As of September 2024, further consideration is needed to ensure the our in-house
 
 ===== 1.25 U Solar Panels ===== 
 
-The schematic shown below represents the 1.25 U Panels, designed using KiCad. 
+This schematic shows the electrical design for a 1.25U Solar Panel System, created using KiCad. The circuit integrates solar cells, blocking diodes, mounting holes, and a power connector.
 
 ![1.25 U Schematic](https://raw.githubusercontent.com/CalgaryToSpace/CTS-SAT-1-Wiki/refs/heads/main/1.25U.png)
 
+1. Solar Cells (Top Section):
+Purpose:
+The solar cells convert sunlight into electrical energy.
+Details:
+Solar cells are connected in series, allowing the output voltage to add up across each cell.
+Groups of cells (like SC1 to SC3, SC4 to SC6, etc.) are grouped into individual "strings."
+Total voltage produced depends on the number of cells in series and the sunlight intensity.
+2. Blocking Diodes:
+Purpose:
+Prevent reverse current from flowing back into the solar cells when they are not generating power (e.g., during nighttime or shaded conditions).
+Details:
+Diodes (D1 to D11) are placed in series with each solar cell string.
+These diodes block reverse current to protect the solar cells and improve system efficiency.
+Each diode has a small voltage drop (~0.2 V for Schottky diodes like PMEG1020AELPX) which is accounted for in the system design.
+3. Power Connector (Right Section):
+Purpose:
+Provides the connection interface between the solar panel and the external system (e.g., battery or MPPT charge controller).
+Details:
+The connector uses a Pico-Clasp model with labeled pins (+VDC and GND).
+Only one output connection is used at a time to ensure simplicity and avoid confusion.
+4. Mounting Holes (Bottom Section):
+Purpose:
+Mechanically secure the solar panel onto its enclosure or structure.
+Details:
+The holes (H1 to H8) correspond to physical locations on the panel for mounting.
+Electrical connections for the holes are tied to ground (GND), likely for grounding the system during assembly.
 
