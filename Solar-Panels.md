@@ -61,5 +61,6 @@ The purpose of a load tester circuit is to evaluate the performance and reliabil
 
 ===== Ope-Amp and MOSFET based Load Tester ===== 
 
+![MOSFET Based Load Tester](Ope-Amp MOSFET based load tester.png)
 
 
