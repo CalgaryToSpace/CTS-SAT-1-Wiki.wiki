@@ -55,3 +55,11 @@ Details:
 The holes (H1 to H8) correspond to physical locations on the panel for mounting.
 Electrical connections for the holes are tied to ground (GND), likely for grounding the system during assembly.
 
+===== Load Tester Circuit ===== 
+
+The purpose of a load tester circuit is to evaluate the performance and reliability of a power supply or electronic system under varying load conditions. By simulating different load scenarios, the circuit ensures the device can maintain stable operation, deliver the required voltage and current, and handle fluctuations effectively. Two design approaches were considered for the load tester: one utilizing a potentiometer-based design for simplicity and manual control, and another employing an operational amplifier and MOSFET-based design for greater precision and dynamic load adjustment.
+
+===== Ope-Amp and MOSFET based Load Tester ===== 
+
+
+
