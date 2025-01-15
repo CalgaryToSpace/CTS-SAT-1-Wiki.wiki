@@ -61,6 +61,6 @@ The purpose of a load tester circuit is to evaluate the performance and reliabil
 
 ===== Ope-Amp and MOSFET based Load Tester ===== 
 
-![Connections between solar panel and EPS](https://raw.githubusercontent.com/CalgaryToSpace/CTS-SAT-1-Wiki/refs/heads/main/load_tester1.png)
+![Ope-Amp Mosfet Based Load Tester](https://raw.githubusercontent.com/CalgaryToSpace/CTS-SAT-1-Wiki/refs/heads/main/load_tester1.png)
 
 
