@@ -63,5 +63,7 @@ The purpose of a load tester circuit is to evaluate the performance and reliabil
 
 ![Ope-Amp Mosfet Based Load Tester](https://raw.githubusercontent.com/CalgaryToSpace/CTS-SAT-1-Wiki/refs/heads/main/load_tester1.png)
 
+An op-amp-based electronic load is a circuit used to simulate and control a precise load current for testing power supplies, batteries, and voltage regulators. It works by using an operational amplifier (op-amp) to regulate the gate voltage of an NMOS transistor, which acts as a variable resistor. A reference voltage, typically provided by a DAC, sets the desired load current. The op-amp compares this reference voltage with the feedback voltage across a sense resistor, which is proportional to the load current. If the feedback voltage is lower than the reference, the op-amp increases the gate voltage, allowing more current to flow through the NMOS transistor until the feedback matches the reference. This closed-loop operation ensures the load current remains stable and precisely controlled, making the circuit ideal for dynamic load simulations and testing in power electronics applications.
+
 
 
