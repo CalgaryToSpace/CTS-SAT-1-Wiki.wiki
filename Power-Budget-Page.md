@@ -6,5 +6,6 @@ This spreadsheet compiles estimates for the consumption and generation of the sa
 Included are separate power consumptions for modes of operation. 
 
 ===== Operation modes =====
+
 Each orbit lasts ~95 minutes. In the "operation modes power budget" tab each mode has every relevant component tabulated with wattage consumption in conjunction with the operation time as a percentage of orbit. Totals are tabulated at the bottom accounting for safety factors, depth of discharge, and regulator efficiency.
 
