@@ -130,7 +130,7 @@ Please note that the width and height of the material are other important factor
 ***
 
 ## Additiona Information for CalgaryToSpace Members
-Please check this document in CalgaryToSpace Google Drive for the training you need to complete at the University of Calgary in order to gain access to manufacturing equipment: **_"Manufactuing Tips for CalgaryToSpace Memebrs"_**
+Please check this document in CalgaryToSpace Google Drive for the training you need to complete at the University of Calgary in order to gain access to manufacturing equipment: **_"Manufacturing Tips for CalgaryToSpace Members"_**
 
 ## What's Been Manufactured 
 This is a list of things that have been manufactured. It is arranged by chronological completion date, with incomplete components being given a status. It also shows who manufactured the component.
