@@ -1,4 +1,4 @@
-====== Onboard Computer (OBC) ======
+# Onboard Computer (OBC)
 
 
 The Onboard Computer (OBC) is a custom PCB, design in-house by CalgaryToSpace members.
@@ -7,13 +7,13 @@ The following are the GitHub Repos for the OBC:
   * https://github.com/CalgaryToSpace/CTS-SAT-1-OBC-PCB
   * https://github.com/CalgaryToSpace/CTS-SAT-1-OBC-Firmware
 
-===== Subteams That Affect It =====
+## Subteams That Affect It
 These are the subsystems & their relevant subteams that affect the performance of the Onboard Computer:
 
-===== Subteams That Are Affected By It =====
+## Subteams That Are Affected By It
 These are the subsystems & their relevant subteams that are affected by the performance of the Onboard Computer:
 
-===== Mission Requirements/Constraints =====
+## Mission Requirements/Constraints
 ^OBC^Requirement Description^Rationale^Verification Methods (Inspection, Analysis, Demonstration, Testing)^Verification Description^AIT Phase^Supports^Supported By^Notes^Automated Software Testing^
 |OBC-1|The OBC shall interface with the MPI.|Payload operated through ground commands relayed by OBC.|Testing|Try all commands, echo from MPI to confirm|A|MOP-1, MOP-2, MOP-4|Power| |Y|
 |OBC-2|The OBC shall program the MPI with updated flight software.|This is necessary to allow any firmware updates to the MPI. |Demonstration | |B| | | |Maybe (Unclear)|
