@@ -157,11 +157,11 @@ This frame was designed and manufactured to prepare for our first vibration test
 This testing P-POD was manufactured to test the fit of our designed satellite and function as a fixture during the vibration test conducted in Calgary, AB, in September 2024. This opportunity allowed us to enhance our manufacturing skills and prepare for the production of our flight frame.
 
 ### Flight Model Frame - Plate (April 2024, Yuki.Z)
-![image](https://github.com/user-attachments/assets/cb00f4f7-107a-4663-b144-513c470efa52)
+![image](https://raw.githubusercontent.com/CalgaryToSpace/CTS-SAT-1-Wiki/refs/heads/main/397598971-cb00f4f7-107a-4663-b144-513c470efa52.png)
 
 ### Flight Model Frame - Side Panels (2024, SendCutSend)
-![image](https://github.com/user-attachments/assets/6ce62c1e-8fd1-4674-bc53-7ab97c8a224d)
+![image](https://raw.githubusercontent.com/CalgaryToSpace/CTS-SAT-1-Wiki/refs/heads/main/397599029-6ce62c1e-8fd1-4674-bc53-7ab97c8a224d.png)
 
 ### Sub Flight Model Frame - Assembled
-![image](https://github.com/user-attachments/assets/3df3af70-abda-492c-8886-cf44dfbfacde)
+![image](https://raw.githubusercontent.com/CalgaryToSpace/CTS-SAT-1-Wiki/refs/heads/main/397599676-3df3af70-abda-492c-8886-cf44dfbfacde.png)
 
