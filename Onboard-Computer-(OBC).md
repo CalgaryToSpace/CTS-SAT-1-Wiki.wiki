@@ -14,7 +14,7 @@ These are the subsystems & their relevant subteams that affect the performance o
 These are the subsystems & their relevant subteams that are affected by the performance of the Onboard Computer:
 
 ## Mission Requirements/Constraints
-^OBC^Requirement Description^Rationale^Verification Methods (Inspection, Analysis, Demonstration, Testing)^Verification Description^AIT Phase^Supports^Supported By^Notes^Automated Software Testing^
+|OBC|Requirement Description|Rationale|Verification Methods (Inspection, Analysis, Demonstration, Testing)|Verification Description|AIT Phase|Supports|Supported By^Notes|Automated Software Testing^
 |OBC-1|The OBC shall interface with the MPI.|Payload operated through ground commands relayed by OBC.|Testing|Try all commands, echo from MPI to confirm|A|MOP-1, MOP-2, MOP-4|Power| |Y|
 |OBC-2|The OBC shall program the MPI with updated flight software.|This is necessary to allow any firmware updates to the MPI. |Demonstration | |B| | | |Maybe (Unclear)|
 |OBC-3|The OBC shall verify that flight software uploaded from the ground is not corrupted.|This will ensure that the correct code is uploaded and that it has not been corrupted.| | |B|MOP-1 through MOP-8| |What might go wrong without CRC?|Y|
