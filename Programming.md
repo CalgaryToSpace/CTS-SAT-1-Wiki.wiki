@@ -1,5 +1,5 @@
 # Programming
-This page is primarily for Software's usage. It's to help new members know what training they need to do to be able to meaningfully contribute, along with a list of purposefully-programming (not member-training pieces to prove their readiness) code. Most of this information is covered on the [[https://github.com/CalgaryToSpace/CTS-SAT-1-OBC-Firmware|CTS-SAT-1 Firmware GitHub repository]].
+This page is primarily for Software's usage. It's to help new members know what training they need to do to be able to meaningfully contribute, along with a list of purposefully-programming (not member-training pieces to prove their readiness) code. Most of this information is covered on the [[CTS-SAT-1 Firmware GitHub repository|https://github.com/CalgaryToSpace/CTS-SAT-1-OBC-Firmware]].
 
 ## What Newbies Need To Train
 This is a list of the training that new software members should complete before being freely allowed to program things for the subteam. See also the Contributing section for code best practices. 
