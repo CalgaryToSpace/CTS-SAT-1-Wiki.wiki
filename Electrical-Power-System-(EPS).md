@@ -6,7 +6,7 @@ These are the subsystems & their relevant subteams that affect the performance o
 
   * [[Solar Panels|Solar Panels]]
   * [[Deployment Switches|Deployment Switches]]
-  * OBC
+  * [[On-Board Computer|OBC]]
   * [Power Budget Spreadsheet](https://github.com/CalgaryToSpace/CTS-SAT-1-Wiki/wiki/Power-Budget)
 ## Subteams That Are Affected By It 
 These are the subsystems & their relevant subteams that are affected by the performance of the Electrical Power System:
