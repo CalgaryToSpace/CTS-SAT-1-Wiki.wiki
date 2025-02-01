@@ -152,6 +152,8 @@ This frame was designed and manufactured to prepare for our first vibration test
 * Coating: Type II, MIL-A-8625
 * Drawing & CAD (Internal Only): 
 * CNC Program (MasterCam, Internal Only): 
+![image](https://github.com/user-attachments/assets/f4fdfc80-6212-45c9-aba7-34bf00a70269)
+
 
 This testing P-POD was manufactured to test the fit of our designed satellite and function as a fixture during the vibration test conducted in Calgary, AB, in September 2024. This opportunity allowed us to enhance our manufacturing skills and prepare for the production of our flight frame.
 
