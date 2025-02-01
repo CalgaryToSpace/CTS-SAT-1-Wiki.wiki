@@ -136,7 +136,7 @@ Please check this document in CalgaryToSpace Google Drive for the training you n
 This is a list of things that have been manufactured. It is arranged by chronological completion date, with incomplete components being given a status. It also shows who manufactured the component.
 
 ### First Frame (May 2023, Yuki.Z)
-![image](https://github.com/user-attachments/assets/ef2113a1-289f-4da6-8291-64d204ce1164)
+![image](https://raw.githubusercontent.com/CalgaryToSpace/CTS-SAT-1-Wiki/refs/heads/main/397597537-ef2113a1-289f-4da6-8291-64d204ce1164.png)
 
 * Machine Used: Waterjet, Manual Mill
 * Material: Aluminum 6061
