@@ -5,7 +5,7 @@ The Solar Panels are what power our satellite while it's in sunlight. The follow
   * https://github.com/CalgaryToSpace/CTS-Solar-Panel-Load-Tester
   * https://github.com/CalgaryToSpace/CTS-SAT-1-Solar-Panels
 
-===== Powering the Solar Panels ===== 
+## Powering the Solar Panels
 
 The EPS uses maximum power point tracking (MPPT) to operate the solar panels at their maximum power point. The maximum power point is determined by a P-V (power-voltage) graph. 
 
@@ -19,7 +19,7 @@ Each COTS solar panel has two power connectors, each with a power pin and a grou
  
 As of September 2024, further consideration is needed to ensure the our in-house solar panels and our COTS solar panels can connect to the EPS.
 
-===== 1.25 U Solar Panels ===== 
+## 1.25 U Solar Panels
 
 This schematic shows the electrical design for a 1.25U Solar Panel System, created using KiCad. The circuit integrates solar cells, blocking diodes, mounting holes, and a power connector.
 
@@ -55,11 +55,11 @@ Details:
 The holes (H1 to H8) correspond to physical locations on the panel for mounting.
 Electrical connections for the holes are tied to ground (GND), likely for grounding the system during assembly.
 
-===== Load Tester Circuit ===== 
+## Load Tester Circuit 
 
 The purpose of a load tester circuit is to evaluate the performance and reliability of a power supply or electronic system under varying load conditions. By simulating different load scenarios, the circuit ensures the device can maintain stable operation, deliver the required voltage and current, and handle fluctuations effectively. Two design approaches were considered for the load tester: one utilizing a potentiometer-based design for simplicity and manual control, and another employing an operational amplifier and MOSFET-based design for greater precision and dynamic load adjustment.
 
-===== Ope-Amp and MOSFET based Load Tester ===== 
+## Ope-Amp and MOSFET based Load Tester 
 
 ![Ope-Amp Mosfet Based Load Tester](https://raw.githubusercontent.com/CalgaryToSpace/CTS-SAT-1-Wiki/refs/heads/main/load_tester1.png)
 
