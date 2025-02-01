@@ -15,6 +15,7 @@ These are the subsystems & their relevant subteams that are affected by the perf
 
 ## Mission Requirements/Constraints
 | OBC | Requirement Description | Rationale | Verification Methods (Inspection, Analysis, Demonstration, Testing) | Verification Description | AIT Phase | Supports | Supported By | Notes |Automated Software Testing |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | OBC-1 | The OBC shall interface with the MPI. | Payload operated through ground commands relayed by OBC. | Testing | Try all commands, echo from MPI to confirm | A | MOP-1, MOP-2, MOP-4 | Power |   | Y |
 | OBC-2 | The OBC shall program the MPI with updated flight software. | This is necessary to allow any firmware updates to the MPI. | Demonstration |  
  | B |   |   |   | Maybe (Unclear) |
