@@ -145,7 +145,7 @@ This is a list of things that have been manufactured. It is arranged by chronolo
 This frame was designed and manufactured to prepare for our first vibration test at the David Florida Laboratory (DFL) in Ottawa, ON. DFL was operated by the Canadian Space Agency (CSA) and was a key facility for spacecraft assembly and testing. This marked our very first opportunity to be involved in the manufacturing process and participate in a vibration test.
 
 ### Testing P-POD / Deployer (January 2024, Yuki.Z)
-![image](https://github.com/user-attachments/assets/6b0c85d4-590f-4956-8811-22917b4b9489)
+![image](https://raw.githubusercontent.com/CalgaryToSpace/CTS-SAT-1-Wiki/refs/heads/main/397599148-6b0c85d4-590f-4956-8811-22917b4b9489.png)
 
 * Machined Used: Waterjet, CNC (TM-2P &, Hass Automation)
 * Material: Aluminum 6061
