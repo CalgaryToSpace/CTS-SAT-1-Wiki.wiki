@@ -3,7 +3,7 @@ This page is primarily for Software's usage. It's to help new members know what 
 
 ## What Newbies Need To Train
 This is a list of the training that new software members should complete before being freely allowed to program things for the subteam. See also the Contributing section for code best practices. 
-  - [[Getting_Started|https://github.com/CalgaryToSpace/CTS-SAT-1-OBC-Firmware/blob/main/docs/00_Getting_Started.md]]
+  - [[Getting Started|https://github.com/CalgaryToSpace/CTS-SAT-1-OBC-Firmware/blob/main/docs/00_Getting_Started.md]]
   - [[Emulating Subsystems|https://github.com/CalgaryToSpace/CTS-SAT-1-OBC-Firmware/blob/main/docs/Emulating_Subsystems.md]]
   - [[Ground Support firmware overview|https://github.com/CalgaryToSpace/CTS-SAT-1-OBC-Firmware/blob/main/cts1_ground_support/README.md]]
 
