@@ -13,3 +13,7 @@ Step 6: Use that as your URL when you add your image into the Wiki proper
 Step 7: Realize that that somehow worked
 
 Step 8: :)
+
+Addendum:
+
+You can also add images to the Wiki by just copy & pasting it onto the doc somewhere? I don't like this approach because I personally don't know where it saves to other than showing up on the Wiki. Would much prefer it be saved onto the repo directly. 
