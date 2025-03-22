@@ -1,0 +1,3 @@
+It is worth keeping good track of requirements during the integration process of the satellite, especially w/ stages like FlatSat integration & testing & the creation of individual test plans. The need to have correctly labelled wires, individual components, etc. 
+
+Cable harnesses need to be constructed well; without the systems considerations to make sure there're no incorrect connections between components' wiring, we needed to rework a set of them on our first round of FlatSat integrations on 2025/03/22
