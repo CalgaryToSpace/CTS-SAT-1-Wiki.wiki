@@ -1,4 +1,4 @@
-# Components selection
+# EPS lessons
 
 In general, don't buy from ISISpace. In our case, we selected their EPS. Its pitfalls: $10K, datasheets are unclear & contain errors, require NDAs.
 
