@@ -1,1 +1,0 @@
-*This original document had nothing written on it*
