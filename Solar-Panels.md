@@ -19,7 +19,7 @@ Each COTS solar panel has two power connectors, each with a power pin and a grou
  
 As of September 2024, further consideration is needed to ensure the our in-house solar panels and our COTS solar panels can connect to the EPS.
 
-## 1.25 U Solar Panels
+## 1.25 U Solar Panels (First Revision)
 
 This schematic shows the electrical design for a 1.25U Solar Panel System, created using KiCad. The circuit integrates solar cells, blocking diodes, mounting holes, and a power connector.
 
