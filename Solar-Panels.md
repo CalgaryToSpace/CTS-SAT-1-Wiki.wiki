@@ -55,6 +55,12 @@ Details:
 The holes (H1 to H8) correspond to physical locations on the panel for mounting.
 Electrical connections for the holes are tied to ground (GND), likely for grounding the system during assembly.
 
+## 1.25 U Solar Panels (Third Revision)
+
+![Solar Panel Third Revision](https://github.com/CalgaryToSpace/CTS-SAT-1-Wiki/blob/main/solar_panel_3rd_revision.png)
+
+In the third revision, we switched over to the KXOB25-05X3F-TB model of the solar cells. We switched over from the Tri-SolX Cells since it's more durable and cost efficient. 
+
 ## Load Tester Circuit 
 
 The purpose of a load tester circuit is to evaluate the performance and reliability of a power supply or electronic system under varying load conditions. By simulating different load scenarios, the circuit ensures the device can maintain stable operation, deliver the required voltage and current, and handle fluctuations effectively. Two design approaches were considered for the load tester: one utilizing a potentiometer-based design for simplicity and manual control, and another employing an operational amplifier and MOSFET-based design for greater precision and dynamic load adjustment.
@@ -64,12 +70,6 @@ The purpose of a load tester circuit is to evaluate the performance and reliabil
 ![Ope-Amp Mosfet Based Load Tester](https://raw.githubusercontent.com/CalgaryToSpace/CTS-SAT-1-Wiki/refs/heads/main/load_tester1.png)
 
 An op-amp-based electronic load is a circuit used to simulate and control a precise load current for testing power supplies, batteries, and voltage regulators. It works by using an operational amplifier (op-amp) to regulate the gate voltage of an NMOS transistor, which acts as a variable resistor. A reference voltage, typically provided by a DAC, sets the desired load current. The op-amp compares this reference voltage with the feedback voltage across a sense resistor, which is proportional to the load current. If the feedback voltage is lower than the reference, the op-amp increases the gate voltage, allowing more current to flow through the NMOS transistor until the feedback matches the reference. This closed-loop operation ensures the load current remains stable and precisely controlled, making the circuit ideal for dynamic load simulations and testing in power electronics applications.
-
-## 1.25 U Solar Panels (Third Revision)
-
-![Solar Panel Third Revision](https://github.com/CalgaryToSpace/CTS-SAT-1-Wiki/blob/main/solar_panel_3rd_revision.png)
-
-In the third revision, we switched over to the KXOB25-05X3F-TB model of the solar cells. We switched over from the Tri-SolX Cells since it's more durable and cost efficient. 
 
 
 
