@@ -69,5 +69,11 @@ An op-amp-based electronic load is a circuit used to simulate and control a prec
 
 ![Solar Panel Third Revision](https://github.com/CalgaryToSpace/CTS-SAT-1-Wiki/blob/main/solar_panel_3rd_revision.png)
 
+In the third revision, we switched over to the KXOB25-05X3F-TB model of the solar cells. We switched over from the Tri-SolX Cells since it's more durable and cost efficient. 
+
+
+
+
+
 
 
