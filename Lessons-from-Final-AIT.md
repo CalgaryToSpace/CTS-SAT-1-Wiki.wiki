@@ -10,3 +10,7 @@ This is the final test of all the systems in terms of design & concept, and is t
   *  You need to inspect and document these differences between the models & reality throughout an AIT campaign.
   * That you need to be methodical and comprehensive in testing - that it was wise to test everything in the frame as if it'd be in orbit and on an individual-component-level, that you need to check if the components respond as expected before & after a test, and that this needs to be done slowly, with rest breaks in between tests.
 
+* The Deployable Composite Lattice Boom needed its deployment mechanism troubleshooted due to concerns about its length and boom design mount being changed. The DCLB's length was changed by its researcher, and the deployment mechanism was changed after our failure at the vibration testing campaign we were part of at the ESA. These changes were designed to make it harder for the boom to release, which would've let us more easily reach our vibration goals. 
+
+  * We resolved this by adding a nitinol leaf spring and taking careful measurements on how far we stowed the boom into the mechanism. 
+
