@@ -23,4 +23,4 @@ We used WireViz to make the diagrams. This software makes the diagrams very beau
 Buy assemblies over individual components where possible to save money. If you need to buy the components individually, buy the connector in the size you need and then buy assemblies and pick the wires out. This will ensure you buy the correct wires. 
 
 When we put together the order for all of the harness parts we needed, we made a table of all of the harnesses we would need, with the parts for each harness in one of the columns. We still bought some of the wrong things. 
-We should've continued to use the spreadsheet we already had instead of making a new table because we didn't order enough for the solar panel harness because we forgot we needed four of that one. We should try to design the spreadsheet to make it easier to translate between harness information and 
+We should've continued to use the spreadsheet we already had instead of making a new table because we didn't order enough for the solar panel harness because we forgot we needed four of that one. We should try to design the spreadsheet to make it easier to translate between harness information and shopping lists. 
