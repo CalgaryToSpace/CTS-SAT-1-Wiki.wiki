@@ -12,5 +12,5 @@ This is the final test of all the systems in terms of design & concept, and is t
 
 * The Deployable Composite Lattice Boom needed its deployment mechanism troubleshooted due to concerns about its length and boom design mount being changed. The DCLB's length was changed by its researcher, and the deployment mechanism was changed after our failure at the vibration testing campaign we were part of at the ESA. These changes were designed to make it harder for the boom to release, which would've let us more easily reach our vibration goals then, but lead to the longer-length boom not being deployable. 
 
-  * We resolved this by adding a nitinol leaf spring and taking careful measurements on how far we stowed the boom into the mechanism. 
+  * We resolved this by adding a nitinol leaf spring and taking careful measurements on how far we stowed the boom into the mechanism. If this were to fail in-orbit, we've also done some calculations on what spinning the satellite to deploy it might look like.
 
