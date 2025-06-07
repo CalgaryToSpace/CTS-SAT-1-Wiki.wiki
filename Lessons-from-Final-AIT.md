@@ -5,3 +5,8 @@ This is the final test of all the systems in terms of design & concept, and is t
 * We had an antenna deployment cable get pinched between the frame wall & the rest of the frame/ADCS. This led to that channel immediately powering off as a preventative measure & an overcurrent fault. What this meant was that a wire was shorting either the ground or the frame.
   * We solved this by rerouting the cable such that it didn't come in contact with the frame.
 
+* After the LEOPS (what does this stand for?) procedure, the antenna wouldn't deploy. This was traced back to a capacitor shorting with the frame's endplate. Had this been tested without being connected to the frame, it wouldn't have been detected - there was nothing within the documentation suggesting that this would've occurred. This underlines the importance of:
+  * Realizing that documentation and reality are different. In our case, it was the orientation of the connector and the capacitor on the antenna that were different, meaning our models were incorrect.
+  *  You need to inspect and document these differences between the models & reality throughout an AIT campaign.
+  * That you need to be methodical and comprehensive in testing - that it was wise to test everything in the frame as if it'd be in orbit, that you need to check if the components respond as expected before & after a test, and that this needs to be done slowly, with breaks allocated in timing.
+
