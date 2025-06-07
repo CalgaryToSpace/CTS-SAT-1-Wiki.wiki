@@ -13,3 +13,5 @@
 '3.5 Proposed Capabilities' = "These capabilities cover the entire life cycle of the system’s operation" - Kaleigh Beer
 
 Very quick edit of what's in the ConOps & what different sections mean & include. Needs to be formatted better, & highlighted to SAT-2
+
+In the development & completion of the ConOps, it should be noted that if one image is chosen to be a high-level diagram at a certain time, its structure must be preserved (in the sense of orientation, labelling conventions, etc), and that the changing of components needs to be easy to illustrate. Perhaps it is best to use some form of layer-based drawing software, w/ a common scale between individual images to make it easy to replace, highlight, remove, & add them to it. Assuming all these are kept w/in a large 3D model, this can be done by getting screenshots of the model at the same zoom level & have them be individual layers, labelled for final production.
