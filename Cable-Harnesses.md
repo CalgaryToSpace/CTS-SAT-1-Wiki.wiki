@@ -6,7 +6,7 @@ Cable harnesses have 3 parts: connectors, crimps, and wires.
 
 # Assembly types
 
-On CTS-SAT-1 we had four types of manufacturing processes: COTS (Custom off the shelf) cables, Supplied, Spliced, and Direct Connection. 
+On CTS-SAT-1 we had four types of manufacturing processes: COTS (Commercial off the shelf) cables, Supplied, Spliced, and Direct Connection. 
 
 COTS cables are purchased directly from a supplier (mostly digikey or mouser) by us. A subcategory of COTS for us is Rewired COTS. For these ones we need to unpick the individual wires and move them around. 
 
