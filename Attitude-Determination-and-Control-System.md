@@ -13,7 +13,7 @@ These are the subsystems & their relevant subteams that affect the performance o
 These are the subsystems & their relevant subteams that are affected by the performance of the Attitude Determination & Control System:
 
 # Sun Pointing Faces
-| -z | +y |
+| -Z | +Y |
 |---|---|
 | Sun/Zenith | Opposite Pin Header |
 
