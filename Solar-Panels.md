@@ -96,3 +96,8 @@ These parameters are not easily found about solar panels, however there are algo
 |Non-Pin Header Side|  |
 |---|---|
 | MPPT CH1 | Connector right underneath solar panel on "non-pin header side" |
+
+# Sun Pointing Faces
+| -z | +y |
+|---|---|
+| Sun/Zenith | Opposite Pin Header |
