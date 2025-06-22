@@ -11,3 +11,17 @@ These are the subsystems & their relevant subteams that affect the performance o
 
 ## Subteams That Are Affected By It
 These are the subsystems & their relevant subteams that are affected by the performance of the Attitude Determination & Control System:
+
+# Coarse Sun Sensor Mappings
+
+| CSS # | CubeSpace Coordinate | CTS Coordinate |
+|---|---|---|
+| 1 | +X (MPI); toward Nadir side | +Z |
+| 2 | +X (MPI); toward Zenith side | +Z |
+| 3 | -Y (Pin Header) | +X |
+| 4 | +Y (Not Pin Header) | -X |
+| 5 | -Z (Sun/Zenith); toward Antenna | +Y |
+| 6 | -X (Antenna); inner | -Z |
+| 7 | +Z (Boom/Nadir) | -Y |
+| 8 | -Z (Sun/Zenith) | +Y |
+| 9 | -X (Antenna/Inner) | -Z |
