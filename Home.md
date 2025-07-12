@@ -19,7 +19,7 @@ The satellite has the following subsystems:
     - [[Deployment Switches]]
     - [[Solar Panels]]
   - [[Attitude Determination and Control System]]
-  - [[GPS]]
+  - [[GNSS Receiver]]
   - [[Communications]] 
   - [[Frame]]
   - [[Camera]]
