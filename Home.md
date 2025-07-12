@@ -20,7 +20,7 @@ The satellite has the following subsystems:
     - [[Solar Panels]]
   - [[Attitude Determination and Control System]]
   - [[GNSS Receiver]]
-  - [[Communications]] 
+  - [[Communications | AX100 UHF Transceiver]] 
   - [[Frame]]
   - [[Camera]]
   - [[Deployable Composite Lattice Boom]]
