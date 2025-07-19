@@ -26,3 +26,53 @@ This is the final test of all the systems in terms of design & concept, and is t
   To prevent this sort of change occurring so last minute, we've come to realize that we should've asked for better solar panel documentation earlier, especially about surface-mounted components & what the charges are at various points on the panels. This was also partially caused by the centralization of our CAD'ing capacity in a single member, whom was the only one with both experience and hardware powerful enough to manage the whole satellite, but that didn't have access to all the components - the team must have more distributed CAD'ing capacity to prevent such a bottleneck from leading to these last-minute changes, whether that be through training more people and/or running off a cloud-based collaborative CAD software is TBD.
 
 * Construct the cable harnesses correctly i.e. put the crimps in the correct way. Backup cable harnesses are highly recommended to prevent needing to scramble for more harnesses in case of harness failure, assembly failure, etc. 
+
+* Most of the firmware should be done before assembly starts. 
+
+* The use of epoxy as conformal coating made our OBC look unprofessional - other options might've been buying clear conformal coating farther in advance (it tends to have long lead times) or to use lead solder (which also helps prevent tin whiskers).
+
+* A combination of ultrasonic cleaner & IPA was used to clean flight hardware. The ultrasonic cleaner was good for electrical components but it _needs_ water soluble flux and its water bath took a while to warm up which was inconvenient. A better method to clean mechanical parts should be considered, such as greasy parts that came from the machine shop, as those took a long time to clean.
+
+* Cable harnesses need to be completed before assembly starts.
+
+* Extra spacers came in clutch for the stack assembly as the components' reality diverged from their CAD.
+
+* Do extensive safe-to-mates & cable harness checks. We had 3 different people check each one, which made sure they were all electrically correct.
+
+* Have more people involved in assembly. We had 5 main people throughout the whole campaign, with a few more in the beginning. This is a lot of work to be done by 5 people!
+
+* For any given component ordered, it's best to have the capacity to turn most things on/off by themselves, if possible.
+
+* We should've used a different ADCS or find a way to utilize more of the stack pins as the ADCS we used needed a lot of the stack pins, leading to a lot of harnesses & more complicated cable routing because of that.
+
+* To test the flight GNSS without it leaving the lab, we routed some coaxial cables out of the cleanroom to a window. This led to it getting 6 satellites in view with the window after a bit of troubleshooting.
+
+* The Flight GNSS is a controlled good, which led to a few complications. It's a tradeoff, but we considered it worth it.
+
+* At the ESA, we learned to take pictures often. However, we didn't start organizing them until halfway through. _Make sure to start organizing (making a GDrive folder, labelling, etc) as soon as you take pictures, if not earlier._
+
+* Keep a lab binder in the cleanroom. This led to some good documentation
+
+* Space-grade heat shrink (PTFE) is really big & doesn't shrink very much. This makes it less secure, which was revolved by pinching the heated heat shrink with pliers to make it fit better.
+
+*  Though flight hardware is worn down throughout assembly steps, you still need to balance keeping flight hardware safe with adequate testing time & adequate assembly checks
+
+* Stay calm & determined in troubleshooting. A level head & resilience will get you far when things don't go exactly as planned.
+
+* Kapton tape should be avoided in areas of tight tolerance. 
+
+* Jank setups are not ideal for testing, but with enough though put into them, they can turn out very helpful.
+
+* Set up a mock satellite assembly to practice cable routing with non-flight harnesses & cables. We wanted to do this, but hadn't budgeted enough time for it to be useful before assembly started.
+
+* **Consider what steps are irreversible or will make further assembly more difficult.** E.g.) epoxying cable harnesses - though this wasn't as bad as we initially thought, this made it more difficult to move or access certain parts of the satellite.
+
+* Ketchup cups & plastic shot glasses make great places to organize & hold fasteners, along with having a bit of IPA in to clean stuff.
+
+* You ideally want to epoxy things only when you're very sure about where it will stay. It's difficult to remove, but not impossible.
+
+* Expect the unexpected. When everything is put together, it won't be the same as you predict.
+
+* Know when to step back & talk about things more before moving on. Know when to take a break. Ignore the desire to just see it progress - you need to be careful, you need to go slow.
+
+* A laminar flow table with access from all sides or a rotating table to do assembly on without rotating the whole LFT would've been helpful.
