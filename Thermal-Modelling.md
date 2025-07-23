@@ -62,14 +62,14 @@ $Q_{out} = Q_{in} + P_{dis}$
 
 $Q_{out} = Q_{net_IR_SC->Earth} + Q_{net_IR_SC->Space}$ (SC = spacecraft)
 
-$Q_{in} = Q_{sun} + Q_{albedo}
+$Q_{in} = Q_{sun} + Q_{albedo}$
 
 Substituting it in,
 
 $Q_{net_IR_SC->Earth} + Q_{net_IR_SC->Space} = Q_{sun} + Q_{albedo} + P_{dis}$
 
 
-$A_{SC->Earth}\dot\epsilon$
+$$T_{SC} = \sqrt[4]{\frac { Q_{sun} + Q_{Albedo} + P_{dis} + A_{SC->Earth}\cdot\bar\epsilon_{SC->Earth}\cdot\sigma\cdot T_{SC->Earth}^4 + A_{SC->Space}\cdot\bar\epsilon_{SC->Space}\cdot\sigma\cdot T_{Space}^4}{\sigma\cdot A_{SC->Earth}\cdot\bar\epsilon_{SC->Earth} + \sigma\cdot A_{SC->Space}\cdot\bar\epsilon_{SC->Space}}}$$
 
 
 
