@@ -11,6 +11,10 @@ it doesn't matter, it's space
 
 ### Radiation
 
+#### Absorptivity and Emissivity
+
+#### Beta Angle
+
 ## Sources of Heat
 
 ### Solar radiation
@@ -37,6 +41,13 @@ This [paper](https://drive.google.com/file/d/1twuTBqSiE6GL0xUs0PjB9duuvh3O7avE/v
 The goal of thermal analysis is to ensure that the temperature of the satellite remains within the operating temperature range of all the sensitive satellite components. Without the insulation of Earth’s atmosphere, the temperature of the satellite can vary wildly, depending on how much solar radiation it receives.
 
 Thermal simulations range from simple models which are quick to solve, to complex models, which provide more precise data, but take longer to build and solve. It is recommended to start with the simplest possible model and work your way to more complex models, verifying your work along the way by ensuring the models provide similar results.
+
+### Hot case and Cold case
+Sometimes, to save time in analyses, only the minimum (cold case) and maximum (hot case) temperatures are determined. 
+
+The hot case is the hottest temperature the satellite will ever experience in orbit. This happens when the input heat is the largest (usually when solar radiation is highest), and the satellite is dissipating the maximum amount of power.
+
+The cold case is the coldest temperature the satellite will ever experience in orbit. This happens when the satellite is in eclipse (the satellite is in the sun's shadow, hiding behind Earth), or when the satellite is farthest from the sun, and the solar radiation is lowest (if there's no eclipse in the orbit). In this case, only infrared radiation and albedo can heat up the satellite. The power dissipated is set to the power dissipated while the satellite is on a "safety mode". However, in the CSA Excel Heat Balance described below, the power dissipated is set to 0, to get the worst case scenario value.
 
 ### Single Node Analysis
 The simplest thermal model imagines the satellite is a single point that is orbiting Earth. The governing heat transfer equations are solved using lumped (average) properties. 
@@ -68,11 +79,25 @@ Substituting it in,
 
 $Q_{net_IR_SC->Earth} + Q_{net_IR_SC->Space} = Q_{sun} + Q_{albedo} + P_{dis}$
 
-Solving for the spacecraft temperature $T_SC$
-$$T_{SC} = \sqrt[4]{\frac { Q_{sun} + Q_{Albedo} + P_{dis} + A_{SC->Earth}\cdot\bar\epsilon_{SC->Earth}\cdot\sigma\cdot T_{SC->Earth}^4 + A_{SC->Space}\cdot\bar\epsilon_{SC->Space}\cdot\sigma\cdot T_{Space}^4}{\sigma\cdot A_{SC->Earth}\cdot\bar\epsilon_{SC->Earth} + \sigma\cdot A_{SC->Space}\cdot\bar\epsilon_{SC->Space}}}$$
+Solving for the spacecraft temperature $T_{SC}$
+
+$$T_{SC} = \sqrt[4]{\frac {Q_{sun} + Q_{Albedo} + P_{dis} + A_{SC->Earth}\cdot\bar\epsilon_{SC->Earth}\cdot\sigma\cdot T_{SC->Earth}^4 + A_{SC->Space}\cdot\bar\epsilon_{SC->Space}\cdot\sigma\cdot T_{Space}^4}{\sigma\cdot A_{SC->Earth}\cdot\bar\epsilon_{SC->Earth} + \sigma\cdot A_{SC->Space}\cdot\bar\epsilon_{SC->Space}}}$$
 
 ##### Spacecraft Physical Parameters
-In this section, enter the size of your satellite. The spreadsheet will automatically calculate the areas of each face.
+In this section, enter the size of your satellite, solar panel area, and radiator area (if applicable). The spreadsheet will automatically calculate the areas of each face.
+
+##### Spacecraft Components Thermo-Optical Properties
+Enter the absorptivities and emissivities of the radiators, solar panels, and frame.
+
+##### Spacecraft View Factors
+The view factor is a scalar that represents the amount of radiation that is actually transferred between two objects that are not directly facing each other (like parallel plates). It is between 0 and 1.
+
+The incident angle is defined as the angle between the solar vector and the normal vector from the satellite face and is dependent on the satellite's orbit. The value of the incident angle in the spreadsheet can be between 0 and 90, or "Shadowed", which means the satellite face receives no solar radiation at all, and the view factor is 0.
+
+TODO: Confirm how to enter incident angles wrt sun and earth
+
+
+
 
 
 
