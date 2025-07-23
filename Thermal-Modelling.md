@@ -42,7 +42,7 @@ Thermal simulations range from simple models which are quick to solve, to comple
 The simplest thermal model imagines the satellite is a single point that is orbiting Earth. The governing heat transfer equations are solved using lumped (average) properties. 
 
 #### CSA Excel Satellite Heat Balance
-The calculations in this spreadsheet are meant to serve as an easy initial step to determine the worst case scenario temperature range the satellite will experience. It assumes steady state, and models the satellite as a single node.
+The calculations in this [Satellite Heat Balance Example](https://docs.google.com/spreadsheets/d/1rL17uGBDoH8urTGbq78Zbs-9VXfnYiWn/edit?usp=drive_link&ouid=101879601836310354010&rtpof=true&sd=true) are meant to serve as an easy initial step to determine the worst case scenario temperature range the satellite will experience. It assumes steady state, and models the satellite as a single node.
 
 ##### Governing Equations
 At steady state,
