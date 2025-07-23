@@ -68,8 +68,13 @@ Substituting it in,
 
 $Q_{net_IR_SC->Earth} + Q_{net_IR_SC->Space} = Q_{sun} + Q_{albedo} + P_{dis}$
 
-
+Solving for the spacecraft temperature $T_SC$
 $$T_{SC} = \sqrt[4]{\frac { Q_{sun} + Q_{Albedo} + P_{dis} + A_{SC->Earth}\cdot\bar\epsilon_{SC->Earth}\cdot\sigma\cdot T_{SC->Earth}^4 + A_{SC->Space}\cdot\bar\epsilon_{SC->Space}\cdot\sigma\cdot T_{Space}^4}{\sigma\cdot A_{SC->Earth}\cdot\bar\epsilon_{SC->Earth} + \sigma\cdot A_{SC->Space}\cdot\bar\epsilon_{SC->Space}}}$$
+
+##### Spacecraft Physical Parameters
+In this section, enter the size of your satellite. The spreadsheet will automatically calculate the areas of each face.
+
+
 
 
 
