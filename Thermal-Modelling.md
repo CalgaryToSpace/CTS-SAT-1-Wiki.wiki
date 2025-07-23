@@ -58,14 +58,18 @@ $$Q_{in} + P_{dis} - Q_{out} = mc\frac{dT}{dt} = 0$$
 
 Rearranging the equation,
 
-$$
-Q_{out} = Q_{in} + P_{dis}
+$Q_{out} = Q_{in} + P_{dis}$
 
-Q_{out} = 
-$$
+$Q_{out} = Q_{net_IR_SC->Earth} + Q_{net_IR_SC->Space}$ (SC = spacecraft)
 
-$Q_{net_IR_SC->Earth} + Q_{net_IR_SC->Space} = Q_{sun} + Q_{albedo} + P_{dis}
+$Q_{in} = Q_{sun} + Q_{albedo}
 
+Substituting it in,
+
+$Q_{net_IR_SC->Earth} + Q_{net_IR_SC->Space} = Q_{sun} + Q_{albedo} + P_{dis}$
+
+
+$A_{SC->Earth}\dot\epsilon$
 
 
 
