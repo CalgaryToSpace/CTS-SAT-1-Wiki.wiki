@@ -98,6 +98,7 @@ The view factor is a scalar that represents the amount of radiation that is actu
 The incident angle is defined as the angle between the solar vector and the normal vector from the satellite face and is dependent on the satellite's orbit. The value of the incident angle in the spreadsheet can be between 0 and 90, or "Shadowed", which means the satellite face receives no solar radiation at all, and the view factor is 0.
 
 # TODO: Confirm how to enter incident angles wrt sun and earth
+Seems like we just enter the highest possible solar radiation value but not sure
 
 ### Average Spacecraft Temperature
 In the end, the spacecraft temperature is calculated using the equation derived in the governing equations section at the hot and cold cases. This serves as the widest possible temperature range the satellite can experience. All other analyses should yield temperatures that lie within this range.
