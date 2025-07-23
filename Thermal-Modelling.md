@@ -7,7 +7,7 @@ Table of Variables
 ### Conduction
 
 ### Convection
-it doesn't matter, it's space
+>it doesn't matter, there's no air in space --Pierre, 2021,2022,2023
 
 ### Radiation
 
