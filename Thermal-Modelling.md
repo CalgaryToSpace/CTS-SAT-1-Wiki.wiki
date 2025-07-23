@@ -52,10 +52,10 @@ The cold case is the coldest temperature the satellite will ever experience in o
 ### Single Node Analysis
 The simplest thermal model imagines the satellite is a single point that is orbiting Earth. The governing heat transfer equations are solved using lumped (average) properties. 
 
-#### CSA Excel Satellite Heat Balance
+## CSA Excel Satellite Heat Balance
 The calculations in this [Satellite Heat Balance Example](https://docs.google.com/spreadsheets/d/1rL17uGBDoH8urTGbq78Zbs-9VXfnYiWn/edit?usp=drive_link&ouid=101879601836310354010&rtpof=true&sd=true) are meant to serve as an easy initial step to determine the worst case scenario temperature range the satellite will experience. It assumes steady state, and models the satellite as a single node.
 
-##### Governing Equations
+### Governing Equations
 At steady state,
 
 $$Q_{in} + P_{dis} - Q_{out} = mc\frac{dT}{dt} = 0$$
@@ -83,13 +83,13 @@ Solving for the spacecraft temperature $T_{SC}$
 
 $$T_{SC} = \sqrt[4]{\frac {Q_{sun} + Q_{Albedo} + P_{dis} + A_{SC->Earth}\cdot\bar\epsilon_{SC->Earth}\cdot\sigma\cdot T_{SC->Earth}^4 + A_{SC->Space}\cdot\bar\epsilon_{SC->Space}\cdot\sigma\cdot T_{Space}^4}{\sigma\cdot A_{SC->Earth}\cdot\bar\epsilon_{SC->Earth} + \sigma\cdot A_{SC->Space}\cdot\bar\epsilon_{SC->Space}}}$$
 
-##### Spacecraft Physical Parameters
+### Spacecraft Physical Parameters
 In this section, enter the size of your satellite, solar panel area, and radiator area (if applicable). The spreadsheet will automatically calculate the areas of each face.
 
-##### Spacecraft Components Thermo-Optical Properties
+### Spacecraft Components Thermo-Optical Properties
 Enter the absorptivities and emissivities of the radiators, solar panels, and frame.
 
-##### Spacecraft View Factors
+### Spacecraft View Factors
 The view factor is a scalar that represents the amount of radiation that is actually transferred between two objects that are not directly facing each other (like parallel plates). It is between 0 and 1.
 
 The incident angle is defined as the angle between the solar vector and the normal vector from the satellite face and is dependent on the satellite's orbit. The value of the incident angle in the spreadsheet can be between 0 and 90, or "Shadowed", which means the satellite face receives no solar radiation at all, and the view factor is 0.
