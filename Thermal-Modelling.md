@@ -108,5 +108,84 @@ This is a library with many functions built for Cubesat analysis. For CTS-SAT-1,
 
 We met with Michael from Princeton and he gave us some really useful info. The recording on Google Drive is [here](https://drive.google.com/file/d/1gFz1ZCL0kli8hMsKmrWYjBuL3FmvTx5w/view?usp=drive_link).
 
+### Example: Oneface_temp.m
+
+```matlab
+% Define constants and parameters
+orbitalPeriod = 5400; % Time for one orbit in seconds (approx 90 minutes)
+numOrbits = 365 * 24 * 60 * 60 / orbitalPeriod; % Number of orbits in a year
+timeStep = 60; % Time step in seconds
+numStepsPerOrbit = orbitalPeriod / timeStep; % Number of steps per orbit
+
+% Initial conditions
+t0 = 300; % Initial temperature in Kelvin
+time = linspace(0, orbitalPeriod, numStepsPerOrbit); % Time vector for one orbit
+
+% Data structure 'd'
+d.mass = 1; % Total mass in kg
+d.uSurface = [1; 0; 0]; % Surface unit vector (assuming x-axis surface)
+d.alpha = 0.7; % Absorptivity
+d.epsilon = 0.9; % Emissivity
+d.area = 0.1; % Surface area in m^2
+d.cP = 900; % Specific heat in J/(kg*K)
+d.powerTotal = 10; % Internal power in W
+d.k = 0.1; % Thermal conductivity in W/(m*K)
+
+% Thermal flux 'p', this would change based on the face 
+% Assuming baseplate (x-y plane) facing the sun
+p = [100; 200; 150]; % Thermal flux in W/m^2
+
+% Dimensions of the satellite
+a = 0.1000; % x axis satellite dimension in meters
+b = 0.1000; % y axis satellite dimension in meters
+c = 0.1000; % z axis satellite dimension in meters (assumed)
+
+% Adjust area based on the baseplate dimensions
+d.area = a * b; % Baseplate area
+
+% Storage for results
+temperatures = zeros(numStepsPerOrbit, 1);
+
+% Calculate temperature changes over one orbit
+for i = 1:numStepsPerOrbit
+    [tDot, ~] = RHSIsothermalCubeSat(t0, time(i), d, p);
+    t0 = t0 + tDot * timeStep;
+    temperatures(i) = t0;
+end
+
+% Plot temperature change over one orbit
+figure;
+plot(time / 60, temperatures); % Convert time to minutes for plotting
+xlabel('Time (minutes)');
+ylabel('Temperature (K)');
+title('Temperature Change Over One Orbit');
+
+% Extend to one year
+annualTemperatures = zeros(numStepsPerOrbit, numOrbits);
+annualTemperatures(:, 1) = temperatures;
+
+for orbit = 2:numOrbits
+    for i = 1:numStepsPerOrbit
+        [tDot, ~] = RHSIsothermalCubeSat(t0, time(i), d, p);
+        t0 = t0 + tDot * timeStep;
+        annualTemperatures(i, orbit) = t0;
+    end
+end
+
+% Average temperature of each face over a year
+averageTemperature = mean(annualTemperatures(:));
+
+% Display average temperature
+fprintf('Average temperature over a year: %.2f K\n', averageTemperature);
+
+% Plot temperature change over one year
+figure;
+plot((1:numOrbits) * orbitalPeriod / 60, annualTemperatures(:)); % Convert time to minutes for plotting
+xlabel('Time (minutes)');
+ylabel('Temperature (K)');
+title('Temperature Change Over One Year');
+
+```
+
 
 
