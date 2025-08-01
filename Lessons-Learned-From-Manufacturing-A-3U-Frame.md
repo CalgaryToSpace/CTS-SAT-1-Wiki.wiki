@@ -41,8 +41,8 @@ Due to our extremely sensitive sensors & expensive ADCS, we needed to use a comb
 - A few aluminum standoffs/spacers & M2 countersinks
 Altogether, we spent ~CA$200 on fasteners. Make sure to be careful with ones from China, as you get what you pay for.
 
-# Epoxy
-We had to use several epoxies on our frame. These included:
+# Epoxies & Adhesives
+We had to use several epoxies & adhesives on our frame. These included:
 - Blue Loctite 242
 - Red Loctite 272
 - 3M Scotch-Weld 2216 B/A Grey Epoxy. Be careful mixing this, as the lid colours are very misleading.
