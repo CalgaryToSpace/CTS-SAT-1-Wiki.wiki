@@ -39,7 +39,7 @@ Due to our extremely sensitive sensors & expensive ADCS, we needed to use a comb
 - A286 age-hardened stainless steel PEM pressfit insert nuts/studs
 - 316 stainless socket heads/nuts
 - A few aluminum standoffs/spacers & M2 countersinks
-Altogether, we spent ~CA$200 on fasteners. Make sure to be careful with ones from China, as you get what you pay for. Some of these fasteners were over a dollar each.
+Altogether, we spent ~CA$200 on fasteners. Make sure to be careful with ones from China, as you get what you pay for.
 
 # Epoxy
 We had to use several epoxies on our frame. These included:
