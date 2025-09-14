@@ -43,7 +43,8 @@ Altogether, we spent ~CA$200 on fasteners. Make sure to be careful with ones fro
 
 # Epoxies & Adhesives
 We had to use several epoxies & adhesives on our frame. These included:
-- Blue Loctite 242
-- Red Loctite 272
-- 3M Scotch-Weld 2216 B/A Grey Epoxy. Be careful mixing this, as the lid colours are very misleading.
-The Blue Loctite & 3M Scotch-Weld satisfied our requirement of a maximum total mass loss of 1%.
+- Blue Loctite 242 - **_Update: Loctite 242 does not meet outgassing specifications as it has a total mass loss higher than 1%_**
+- Red Loctite 272 - **_Update: Loctite 272 does not meet outgassing specifications as it has a total mass loss higher than 1%_**
+- 3M Scotch-Weld 2216 B/A Grey Epoxy. Be careful mixing this, as the lid colours are very misleading. Further, don't use this on your OBC, as it might excessively affect its thermal cycles.
+The Blue Loctite & 3M Scotch-Weld (at the time) satisfied our requirement of a maximum total mass loss of 1%.
+**We don't recommend using Cyanoacrylate due to it not meeting outgassing specifications**
