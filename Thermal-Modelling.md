@@ -4,14 +4,23 @@ Table of Variables
 | --- | --- | --- | --- |
 
 ## Modes of Heat Transfer
+Heat is thermal energy in motion!
+
 ### Conduction
+Heat is transferred via collisions between molecules. It occurs in the walls of the frame and between satellite components in direct contact.
+
+Governed by Fourier's Law
 
 ### Convection
+Heat is transferred via bulk movement of molecules (occurs in fluids). Does not occur in our application.
+
 >it doesn't matter, there's no air in space --Pierre, 2021,2022,2023
 
 ### Radiation
+Heat is transferred via electromagnetic waves! **Does not require a medium! This is the main way heat transfer occurs in Cubesats** 
 
 #### Absorptivity and Emissivity
+**Absorptivity**:
 
 #### Beta Angle
 
