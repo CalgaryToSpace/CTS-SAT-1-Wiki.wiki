@@ -9,15 +9,15 @@ This is a list of the training that new software members should complete before 
 
 ## What's Been Done
 The Software team uses GitHub [[Issues|https://github.com/CalgaryToSpace/CTS-SAT-1-OBC-Firmware/issues]] and [[Pull Requests|https://github.com/CalgaryToSpace/CTS-SAT-1-OBC-Firmware/pulls]] to keep track of tasks and completion, as well as the contributors thereto. Each major subsystem of the satellite requires its own code, including but not limited to: 
-  - EPS (in progress, Parker L)
-  - GPS (not yet started)
-  - Antenna (in progress, Kale F)
-  - ADCS (in progress, Nadeem M)
-  - MPI (in progress, Dr. Burchill)
-  - LittleFS (in progress, Saksham P)
-  - FreeRTOS (in progress, Chris K)
-  - Flash Memory (TBD)
-  - Camera (not yet started)
+  - EPS: Parker L ([@DeflateAwning](https://github.com/DeflateAwning))
+  - GPS: TBA
+  - Antenna: Kale F ([@KaleF07](https://github.com/KaleF07))
+  - ADCS: Nadeem M ([@DeemDeem52](https://github.com/DeemDeem52))
+  - MPI: Dr. Burchill ([@JohnathanBurchill](https://github.com/JohnathanBurchill))
+  - LittleFS: Saksham P ([@Saksham-P](https://github.com/Saksham-P))
+  - FreeRTOS: Chris K ([@christopherkinyua](https://github.com/christopherkinyua))
+  - Flash Memory: Marko V ([@Makiv1](https://github.com/Makiv1))
+  - Camera: TBA
 
 Additional important components of the software which are contained in all programs include:
   - Telecommands (to communicate with the satellite)
