@@ -21,8 +21,6 @@ CTS-SAT-1 is CalgaryToSpace's first satellite: a loaf-of-bread-sized 3U satellit
 
 ### CTS-SAT-1 Subsystems
 
-The satellite has the following subsystems:
-
   - [[Onboard Computer (OBC)]]
   - [[Electrical Power System (EPS)]]
     - [[Deployment Switches]]
@@ -41,10 +39,11 @@ The satellite has the following subsystems:
   - [[Manufacturing]] - Structural
   - [[Thermal Modelling]]
   - [[Vibe Test]]
+  - [[Concept of Operations]]
   - [[How To Add Images Onto The Wiki]]
 
 ### CTS-SAT-1 Lessons Learned
 
+  - [[General Lessons Learned]]
   - [[Lessons Learned From Manufacturing A 3U Frame]]
   - [[Lessons from Final AIT]]
-  - [[General Lessons Learned]]
