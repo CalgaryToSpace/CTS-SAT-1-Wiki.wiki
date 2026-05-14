@@ -1,9 +1,13 @@
-# The Camera 
+# Camera
 
-The Camera is one of the experiments that are part of CTS-SAT-1. From what I can tell, its main use is to observe the deployment of the Boom, preferably with the Earth or some other large obvious object to make it easier to see... after all, it's hard to see black-on-black. It might also be used for publicity, but idk.
+The camera is part of both experiments on CTS-SAT-1: the boom and the MPI.
 
-## Subteams That Affect It
-These are the subsystems & their relevant subteams that affect the performance of the Camera:
+**Model**: [SkyFox piCAM Flight Model](https://www.skyfoxlabs.com/product/27-picam)
 
-## Subteams That Are Affected By It
-These are the subsystems & their relevant subteams that are affected by the performance of the Camera:
+## Purpose
+
+The camera's main use is to observe the deployment of the boom and assess its behaviour in a space environment.
+
+The camera's secondary use is to view the aurora as the satellite flies over and collects MPI data, in order to correlate MPI data to auroral events. The STEVE phenomenon is of particular interest.
+
+The camera will also be used to take images of the earth for public engagement purposes.
