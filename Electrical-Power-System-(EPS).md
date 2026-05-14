@@ -1,12 +1,15 @@
 # Electrical Power System (EPS)
-The Electrical Power System is what dictates the power usage among the satellite.
 
-## Subteams That Affect It 
-These are the subsystems & their relevant subteams that affect the performance of the Electrical Power System:
+CTS-SAT-1 uses a COTS EPS from ISISpace. The model is the Type C EPS.
+
+The Electrical Power System collects and conditions power from solar panels, chargers its batteries, and distributes power to various subsystems.
+
+Distribution channels are independently monitored (voltage) and are switchable.
+
+## See Also
 
   * [[Solar Panels|Solar Panels]]
   * [[Deployment Switches|Deployment Switches]]
   * [[OBC|Onboard Computer (OBC)]]
   * [Power Budget Spreadsheet](https://github.com/CalgaryToSpace/CTS-SAT-1-Wiki/wiki/Power-Budget)
-## Subteams That Are Affected By It 
-These are the subsystems & their relevant subteams that are affected by the performance of the Electrical Power System:
+
