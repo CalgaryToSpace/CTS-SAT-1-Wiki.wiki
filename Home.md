@@ -35,14 +35,8 @@ The satellite has the following subsystems:
   - [[Deployable Composite Lattice Boom]]
   - [[Mini Plasma Imager (MPI)]]
 
-### CTS-SAT-1 Progress Pages
-
-This is a list of pages that give progress updates for respective subteams, whether it be manufacturing progress, programming progress, launch specifications, etc. The individual pages may offer chronological updates, who's responsible for something, who has completed something, etc.
-  - [[Manufacturing]] - Structural
-  - [[Programming]] - Software
-  - [[Documenting Issues]] - Whole Team(?)
-
 ### CTS-SAT-1 Miscellaneous Pages
 
+  - [[Manufacturing]] - Structural
   - [[Thermal Modelling]]
   - [[Vibe Test]]
