@@ -9,7 +9,9 @@ The following are the GitHub Repos for the OBC:
 
 The OBC is centered about an STM32L4R5 microcontroller running custom firmware, written in C.
 
-The OBC also contains the following features:
+
+## Features
+
 * Picoblade connectors to most other subsystems
 * Temperature sensor
 * RF switch, controlled by firmware, to select between Dipole Antenna A and Dipole Antenna B (plus associated RF connectors)
