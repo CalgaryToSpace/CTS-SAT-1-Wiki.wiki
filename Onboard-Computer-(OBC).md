@@ -7,13 +7,17 @@ The following are the GitHub Repos for the OBC:
   * https://github.com/CalgaryToSpace/CTS-SAT-1-OBC-PCB
   * https://github.com/CalgaryToSpace/CTS-SAT-1-OBC-Firmware
 
-## Subteams That Affect It
-These are the subsystems & their relevant subteams that affect the performance of the Onboard Computer:
+The OBC is centered about an STM32L4R5 microcontroller running custom firmware, written in C.
 
-## Subteams That Are Affected By It
-These are the subsystems & their relevant subteams that are affected by the performance of the Onboard Computer:
+The OBC also contains the following features:
+* Picoblade connectors to most other subsystems
+* Temperature sensor
+* RF switch, controlled by firmware, to select between Dipole Antenna A and Dipole Antenna B (plus associated RF connectors)
+* RS-422 transceiver for interfacing with the MPI payload
+
 
 ## Mission Requirements/Constraints
+
 | OBC | Requirement Description | Rationale | Verification Methods (Inspection, Analysis, Demonstration, Testing) | Verification Description | AIT Phase | Supports | Supported By | Notes |Automated Software Testing |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | OBC-1 | The OBC shall interface with the MPI. | Payload operated through ground commands relayed by OBC. | Testing | Try all commands, echo from MPI to confirm | A | MOP-1, MOP-2, MOP-4 | Power |   | Y |
