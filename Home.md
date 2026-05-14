@@ -27,6 +27,7 @@ The satellite has the following subsystems:
   - [[Electrical Power System (EPS)]]
     - [[Deployment Switches]]
     - [[Solar Panels]]
+    - [[Power Budget]]
   - [[Attitude Determination and Control System]]
   - [[GNSS Receiver]]
   - [[AX100 UHF Transceiver]] 
@@ -40,3 +41,10 @@ The satellite has the following subsystems:
   - [[Manufacturing]] - Structural
   - [[Thermal Modelling]]
   - [[Vibe Test]]
+  - [[How To Add Images Onto The Wiki]]
+
+### CTS-SAT-1 Lessons Learned
+
+  - [[Lessons Learned From Manufacturing A 3U Frame]]
+  - [[Lessons from Final AIT]]
+  - [[General Lessons Learned]]
