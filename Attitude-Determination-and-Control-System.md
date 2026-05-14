@@ -2,22 +2,18 @@
 
 The Attitude Determination & Control System is used to determine and control the attitude of the satellite via a negative feedback loop.
 
-### Model: CubeSpace Gen 1 ADCS
+**Model:** CubeSpace Gen 1 ADCS
 
-The ADCS selected is able to complete the 90-degree rotation maneuver required by the CTS-SAT-1 mission.
+## Capabilities
 
-## Subteams That Affect It 
-These are the subsystems & their relevant subteams that affect the performance of the Attitude Determination & Control System:
+* The ADCS selected is able to complete the 90-degree rotation maneuver required by the CTS-SAT-1 mission, in order to orient the MPI payload's aperature both horizontal and vertical (with respect to the horizon).
 
-## Subteams That Are Affected By It
-These are the subsystems & their relevant subteams that are affected by the performance of the Attitude Determination & Control System:
-
-# Sun Pointing Faces
+## Sun Pointing Faces
 | -Z | +Y |
 |---|---|
 | Sun/Zenith | Opposite Pin Header |
 
-# Coarse Sun Sensor Mappings
+## Coarse Sun Sensor Mappings
 
 | CSS # | CubeSpace Coordinate | CTS Coordinate |
 |---|---|---|
