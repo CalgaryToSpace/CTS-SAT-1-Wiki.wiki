@@ -1,1 +1,0 @@
-When assembling the stack of your CubeSat & using PC104-derived PCBs, make sure to check the stack header's spacing using the standard length of PC104 pins - this will avoid having to rework the stack header spacers or pins themselves throughout assembly, whether FlatSat or Final Assembly
