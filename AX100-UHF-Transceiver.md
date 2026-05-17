@@ -25,8 +25,8 @@ The following is an opinionated review of the AX100 transceiver, pertaining to i
 * Power-efficient
 * Ready-to-use SatNOGS integration via `gr_satellites`, so beacons get picked up by SatNOGS without any significant SatNOGS configuration
 * Built-in ping functionality (useful in case the Onboard Computer is a brick)
-* Built-in reconfiguration
-* Space safety features like watchdogs
+* Built-in reconfiguration over-the-air
+* Space safety features like watchdogs, backup configurations, etc.
 
 ### Cons
 
