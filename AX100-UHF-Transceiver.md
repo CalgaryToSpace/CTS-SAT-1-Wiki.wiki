@@ -2,6 +2,10 @@
 
 The AX100 UHF (Ultra-High Frequency) Transceiver handles telecommands.
 
+## Configuration
+
+A copy of the AX100's configuration, as launched (with the HMAC key redacted), is available [in the CTS-SAT-1-Ground-Station repository's docs, at `docs/AX100_Config_Dump.txt`](https://github.com/CalgaryToSpace/CTS-SAT-1-Ground-Station/blob/c1124aea18180a7c65bad296339b31d21064e1de/docs/AX100_Config_Dump.txt).
+
 ## DMC3 Daughterboard Connection
 
 The DMC3 daughterboard hosts the GNSS receiver and the AX100 UHF transceiver.
