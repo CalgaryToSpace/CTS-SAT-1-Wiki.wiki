@@ -12,7 +12,7 @@ The DMC3 daughterboard hosts the GNSS receiver and the AX100 UHF transceiver.
 
 The AX100 transceiver is mounted on the top-side of the DMC3 (the side with the stack header sockets). It connects via the X2 connector (spring-loaded).
 
-The AX100 interfaces with the OBC via I2C, via the Stack Header pins H1-41 and H1-43.
+The AX100 interfaces with the OBC via I2C, via the Stack Header pins H1-41 and H1-43 (for downlink). The AX100 also interfaces with the OBC via UART (KISS framing) for uplink.
 
 ## Review
 
