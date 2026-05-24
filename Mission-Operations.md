@@ -4,7 +4,7 @@ Mission operations encompass the planning and execution of telecommand schedulin
 
 ## Major Milestones
 
-Timestamps of milestones are in local time in Calgary (`America/Edmonton` timezone), which alternates between UTC+6 and UTC+7. Timestamps are generally +/- 15 minutes.
+Timestamps of milestones are in local time in Calgary (`America/Edmonton` timezone), which alternates between UTC-6 and UTC-7. Timestamps are generally +/- 15 minutes.
 
 * **2026-05-03 07:00** - FrontierSat launched on the CAS500-2 SpaceX Falcon 9 mission.
 * **2026-05-03 02:17:19** - FrontierSat was deployed and powered on.
