@@ -11,7 +11,7 @@ The Mini Plasma Imager is FrontierSat's primary scientific instrument, and it is
 
 Think of it as a windsock for space weather. Just as a windsock reveals the speed and direction of the wind at an airfield, the MPI reveals the speed and direction of ionospheric ion flows. The technical term for this kind of instrument is an *anemometer*.
 
-The MPI's data will be correlated to reported sightings of the [STEVE auroral phenomenon](https://en.wikipedia.org/wiki/STEVE), a specific type of aurora characterized by 
+The MPI's data will be correlated to reported sightings of the [STEVE auroral phenomenon](https://en.wikipedia.org/wiki/STEVE).
 
 ## Why Does Ionospheric Wind Matter?
 
