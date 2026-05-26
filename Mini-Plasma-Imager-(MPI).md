@@ -83,7 +83,7 @@ A successful demonstration will establish confidence in the MPI as a viable inst
 
 * The internal-only full **Interface Control Document** (ICD v1.5, UCalgary, May 2025) is the authoritative technical reference for all electrical, mechanical, and data interface details.
 * For broader ionospheric physics context, the [NASA Space Physics Data Facility](https://spdf.gsfc.nasa.gov/) maintains archives of decades of in-situ ionospheric measurements from missions like DMSP, SWARM, and C/NOFS that the MPI data will eventually complement.
-* ESA's [Swarm mission](https://en.wikipedia.org/wiki/Swarm_(spacecraft)) performs similar on-orbit measurements of ionospheric flow, providing a complementary data source for the MPI.
+* ESA's [Swarm mission](https://en.wikipedia.org/wiki/Swarm_(spacecraft)) performs similar on-orbit measurements of ionospheric flow, providing a complementary data source for the MPI via its [Langmuir probe](https://en.wikipedia.org/wiki/Langmuir_probe) and Thermal Ion Imager (TII).
 
 ## Disclaimer
 
