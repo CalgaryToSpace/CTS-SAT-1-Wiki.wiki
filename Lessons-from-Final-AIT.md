@@ -76,3 +76,21 @@ This is the final test of all the systems in terms of design & concept, and is t
 * Know when to step back & talk about things more before moving on. Know when to take a break. Ignore the desire to just see it progress - you need to be careful, you need to go slow.
 
 * A laminar flow table with access from all sides or a rotating table to do assembly on without rotating the whole LFT would've been helpful.
+
+### List of Anomalies During AIT
+
+The following is a list of things that went "wrong" during AIT. Each of these were ultimately resolved (or worked around), and the mission went on to experience success, but we document them here so others can learn from them. Many are explained in the Lessons Learned above.
+
+
+1. The structure failed to meet CDS Rev 14 spec with only 75% rail contact due to non-straight rails.
+2. Wires got pinched on 2-3 subsequent assemblies.
+3. Many cables were assembled with the wrong length and were epoxied into the satellite before noticing (e.g., MPI-area solar panels).
+4. The spacings between components in the stack weren't accurately modelled, and weren't emperically validated until partway through AIT. All components were available in the workroom for >1 year, but no one did a test fit.
+5. The coordinate system of the satellite remained poorly defined and poorly-understood well into AIT, leading to extremely-confusing integration and testing of the ADCS system.
+6. One ADCS coarse sun senor was left inoperable because we had to break epoxy after 8h of curing. Luckily, we installed 2 sensors on that face, so all was fine.
+7. The frame's rails had a bump around the separation switches. Could/should have been detected with a dial indicator in the machine shop to check flatness and straightness. Instead, the satellite rails had to be sanded in the cleanroom.
+    * Dial indicator validations should be done before assembly begins.
+8. Two solar cells (one COTS and one in-house) were damaged by a rushed tool maneuver, where a wrench struck the solar cell while tightening a bolt.
+9. The solar panels risked damage while occassionally being bumped in frustration after long work hours.
+10. Near-fatal failure to design the frame with appropriate tolerances on the antenna deployment board. The frame shorted out a capacitor at the edge of the PCB. Luckily, it was detected during testing.
+11. The deployment switches were installed backwards, and thus are prone to breaking when being inserted into the deployer.
