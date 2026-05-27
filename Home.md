@@ -22,6 +22,8 @@ CTS-SAT-1 is CalgaryToSpace's first satellite: a loaf-of-bread-sized 3U satellit
 
 ### CTS-SAT-1 Subsystems
 
+  - Payload: [[Mini Plasma Imager (MPI)]]
+  - Payload: [[Deployable Composite Lattice Boom]]
   - [[Onboard Computer (OBC)]]
   - [[Electrical Power System (EPS)]]
     - [[Deployment Switches]]
@@ -32,8 +34,6 @@ CTS-SAT-1 is CalgaryToSpace's first satellite: a loaf-of-bread-sized 3U satellit
   - [[AX100 UHF Transceiver]] 
   - [[Frame]]
   - [[Camera]]
-  - [[Deployable Composite Lattice Boom]]
-  - [[Mini Plasma Imager (MPI)]]
 
 ### CTS-SAT-1 Miscellaneous Pages
 
