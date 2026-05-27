@@ -1,5 +1,8 @@
+
 ### CTS-SAT-1 Subsystems
 
+  - Payload: [[Mini Plasma Imager (MPI)]]
+  - Payload: [[Deployable Composite Lattice Boom]]
   - [[Onboard Computer (OBC)]]
   - [[Electrical Power System (EPS)]]
     - [[Deployment Switches]]
@@ -10,8 +13,6 @@
   - [[AX100 UHF Transceiver]] 
   - [[Frame]]
   - [[Camera]]
-  - [[Deployable Composite Lattice Boom]]
-  - [[Mini Plasma Imager (MPI)]]
 
 ### CTS-SAT-1 Miscellaneous Pages
 
