@@ -15,14 +15,26 @@ The Attitude Determination & Control System is used to determine and control the
 
 ## Coarse Sun Sensor Mappings
 
-| CSS # | CubeSpace Coordinate | CTS Coordinate |
-|---|---|---|
-| 1 | +X (MPI); toward Nadir side | +Z |
-| 2 | +X (MPI); toward Zenith side | +Z |
-| 3 | -Y (Pin Header) | +X |
-| 4 | +Y (Not Pin Header) | -X |
-| 5 | -Z (Sun/Zenith); toward Antenna | +Y |
-| 6 | -X (Antenna); inner | -Z |
-| 7 | +Z (Boom/Nadir) | -Y |
-| 8 | -Z (Sun/Zenith) | +Y |
-| 9 | -X (Antenna/Inner) | -Z |
+The Coarse Sun Sensors (CSS) are epoxied onto every face of the satellite, with some faces having two sensors.
+
+| CSS # | CubeSpace ADCS Coordinate | CTS Coordinate | Face Description | CSS Location on Face |
+|---|---|---|---|---|
+| 1 | +X  | +Z | MPI faceplate | Toward Nadir side
+| 2 | +X  | +Z | MPI faceplate | Toward Zenith side
+| 3 | -Y | +X | Stack Pin Header face | Only one CSS on face |
+| 4 | +Y | -X | Opposite to Stack Pin Header face | Only one CSS on face |
+| 5 | -Z | +Y | Sun/Zenith face | CSS placed closest to Antennas |
+| 6 | -X  | -Z | Antenna face | Inner-most CSS, closest to the center of the face |
+| 7 | +Z | -Y | Boom/Nadir face | Only one CSS on face |
+| 8 | -Z  | +Y | Sun/Zenith face | CSS placed farthest away from Antennas |
+| 9 | -X | -Z | Antenna face | Outer-most CSS, closest to the edge of the face |
+| 10 | Unused | Unused | N/A | N/A |
+
+<details summary="Image of the CSS mappings field notes">
+When in doubt, it's tough to beat the immutability of hand-written notes. Image captured 2025-06-21.
+
+<br>
+
+<img width="419" height="672" alt="2025-06-21_ADCS_Sensors" src="https://github.com/user-attachments/assets/7b76b42f-27c6-4242-8caa-d8e8a087217f" />
+
+</details>
