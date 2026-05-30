@@ -13,4 +13,7 @@ Timestamps of milestones are in local time in Calgary (`America/Edmonton` timezo
 * **2026-05-10 11:59 -6:00** - First successful telecommand uplinks.
 * **2026-05-10 12:32 -6:00** - More successful telecommand uplinks. Successfully set the message in the beacon packets to "Happy Mother's Day from CTS FrontierSat". Successfully synced the satellite's time via radio telecommand.
 * **2026-05-11 12:13 -6:00** - Used a telecommand to reboot the EPS in attempt to fix the battery/solar panel reporting glitch.
+* **2026-05-22 11:52 -6:00** - Enabled ADCS power for the first time, and stored angular rates to a file.
+* **2026-05-24 06:37:45 -0:00** - First telecommand response downlink received via SatNOGS.
 * **2026-05-26 12:11 -6:00** - Installed the [T/R Switch PCB, Rev 1](https://github.com/CalgaryToSpace/CTS-Ground-Station-UHF-Antenna-Switch) in the control room and successfully uplinked command(s) through it.
+* **2026-05-28 22:40:57 -0:00** - Beginning of intentionally downlinking tons of command responses (>100) to validate the capabilities of the SatNOGS network. Downlinked many copies of EPS data, root filesystem listing, ADC battery voltage read, and ADCS identification.
