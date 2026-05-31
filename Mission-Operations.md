@@ -22,3 +22,4 @@ Timestamps of milestones are in local time in Calgary (`America/Edmonton` timezo
 * **2026-05-30 23:53 -06:00** - Requested ADCS coarse sun sensor values for the first time, alongside EPS solar panel power data. Received data wasn't too useful yet, but 
 * **2026-05-31 07:09:10 -00:00** - First `LOG_MESSAGE`-type packet downlinked (and received by SatNOGS) after enabling the radio log sink.
 * **2026-05-31 08:42:21 -00:00** - First `LOG_MESSAGE` packet containing an emoji downlinked.
+* **2026-05-31 12:09 -06:00** - Uplinked telecommand to switch to the HSE (High-Speed External) clock on the OBC, which enables more accurate timekeeping. Subsequent logs and telecommand responses indicate the switch was successful, and that time syncs with the EPS are occuring less frequently than before (i.e., OBC timekeeping is more accurate).
