@@ -26,7 +26,7 @@ The Coarse Sun Sensors (CSS) are epoxied onto every face of the satellite, with 
 | 5 | -Z | +Y | Sun/Zenith face | CSS placed closest to Antennas |
 | 6 | -X  | -Z | Antenna face | Inner-most CSS, closest to the center of the face |
 | 7 | +Z | -Y | Boom/Nadir face | Only one CSS on face |
-| 8 | -Z  | +Y | Sun/Zenith face | CSS placed farthest away from Antennas |
+| 8 | -Z (Unused)  | +Y | Sun/Zenith face | CSS placed farthest away from Antennas - CSS was dead during test and is unused in config |
 | 9 | -X | -Z | Antenna face | Outer-most CSS, closest to the edge of the face |
 | 10 | Unused | Unused | N/A | N/A |
 
