@@ -4,9 +4,9 @@ Mission operations encompass the planning and execution of telecommand schedulin
 
 ## Milestones
 
-Timestamps are generally +/- 15 minutes, especially for actions completed during overpasses. Most UTC timestamps are derived precisely from SatNOGS data. While many of these milestones are fun (see: first emoji downlinked), this list is intended to be extremely comprehensive, requiring in-depth knowledge of CTS-SAT-1's functionality to fully grasp.
+Timestamps are generally +/- 15 minutes, especially for actions completed during overpasses. Most UTC timestamps are derived precisely from SatNOGS data. This list includes events that range from fun (see: first emoji downlinked) to exciting (see: first image captured) to brutally honest (see: first filesystem anomaly).
 
-Above all, this list aims to capture general power and orbit-affecting events explicitly, in an aim to assist LEO deorbit model development. We aim to accurately capture every ADCS actuator operation performed (i.e., operations which affect the satellite's drag properties).
+Above all, this list aims to capture general power and orbit-affecting events explicitly, in an aim to assist LEO deorbit model development research. We aim to accurately capture every ADCS actuator operation performed (i.e., operations which affect the satellite's drag properties).
 
 * **2026-05-03 01:00 -06:00** - The [SpaceX Falcon 9](https://en.wikipedia.org/wiki/List_of_Falcon_9_and_Falcon_Heavy_launches) rocket carrying FrontierSat launched. The [CAS500-2 mission](https://www.spacex.com/launches/cas500-2), a rideshare with 45 satellites total, was SpaceX flight #635.
     * FrontierSat was manifested by ExoLaunch. Exolaunch manifested 24 out of 45 payloads/satellites on this Falcon 9 mission.
