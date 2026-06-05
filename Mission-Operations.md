@@ -2,9 +2,11 @@ CTS-SAT-1 mission operations are carried out by members of the CalgaryToSpace te
 
 Mission operations encompass the planning and execution of telecommand scheduling, operating the satellite during overpasses, system commissioning (especially of the ADCS), and decisions related to scientific data collection.
 
-## Major Milestones
+## Milestones
 
-Timestamps are generally +/- 15 minutes, especially for actions completed during overpasses.
+Timestamps are generally +/- 15 minutes, especially for actions completed during overpasses. Most UTC timestamps are derived precisely from SatNOGS data. While many of these milestones are fun (see: first emoji downlinked), this list is intended to be extremely comprehensive, requiring in-depth knowledge of CTS-SAT-1's functionality to fully grasp.
+
+Above all, this list aims to capture general power and orbit-affecting events explicitly, in an aim to assist LEO deorbit model development. We aim to accurately capture every ADCS actuator operation performed (i.e., operations which affect the satellite's drag properties).
 
 * **2026-05-03 01:00 -06:00** - FrontierSat launched on the CAS500-2 SpaceX Falcon 9 mission.
 * **2026-05-03 02:17:19 -06:00** - FrontierSat was deployed and powered on.
@@ -23,3 +25,7 @@ Timestamps are generally +/- 15 minutes, especially for actions completed during
 * **2026-05-31 07:09:10 -00:00** - First `LOG_MESSAGE`-type packet downlinked (and received by SatNOGS) after enabling the radio log sink.
 * **2026-05-31 08:42:21 -00:00** - First `LOG_MESSAGE` packet containing an emoji downlinked.
 * **2026-05-31 12:09 -06:00** - Uplinked telecommand to switch to the HSE (High-Speed External) clock on the OBC, which enables more accurate timekeeping. Subsequent logs and telecommand responses indicate the switch was successful, and that time syncs with the EPS are occuring less frequently than before (i.e., OBC timekeeping is more accurate).
+* **2026-06-01 05:38:53 -00:00** - Confirmed the firmware's [SHA256 hash is correct (matches the `sat-1-rc3` tag's comments)](https://github.com/CalgaryToSpace/CTS-SAT-1-OBC-Firmware/releases/tag/sat-1-rc3) in orbit for the first time. We can now be confident that any potential bitflips in the firmware occurred _after_ this point in time.
+* **2026-06-01 06:27:40.546 -00:00** - First camera image captured into `camera/2026-06-01_capture.img` (with associated execution record `camera/2026-06-01_capture.run`). Not downlinked until later, but captured. Unknown satellite pointing. Captured using `d` (daylight) lighting mode. Intention: Confirm the Deployable Composite Lattice Boom (DCLB) survived the launch undeployed.
+* **2026-06-01 08:24:50 -00:00** - First filesystem anomaly. While still under investigation as of 2026-06-05 ([related PR](https://github.com/CalgaryToSpace/CTS-SAT-1-OBC-Firmware/pull/648)), downlink commands started failing with LFS Error Code `-12` (`NOMEM`), suggesting FreeRTOS malloc failures, possibly due to heap fragmentation and/or failure-to-free errors in LittleFS. There were no further symptoms, and a system reboot resolves all issues. The issue appears to surface only after >10 (maybe >50) filesystem operations.
+* **2026-06-02 07:05:16 -00:00** - First GNSS timestamp collected to a file (GPS time `2421,198334.004`, collected into `gnss_data/20260602.gnss`). The rest of the GNSS file contains `RXSTATUSEVENTA` logs, suggesting error message `"<15% available SVs tracked well"`.
