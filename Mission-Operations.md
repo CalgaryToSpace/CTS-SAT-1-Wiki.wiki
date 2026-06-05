@@ -8,7 +8,8 @@ Timestamps are generally +/- 15 minutes, especially for actions completed during
 
 Above all, this list aims to capture general power and orbit-affecting events explicitly, in an aim to assist LEO deorbit model development. We aim to accurately capture every ADCS actuator operation performed (i.e., operations which affect the satellite's drag properties).
 
-* **2026-05-03 01:00 -06:00** - FrontierSat launched on the CAS500-2 SpaceX Falcon 9 mission.
+* **2026-05-03 01:00 -06:00** - The [SpaceX Falcon 9](https://en.wikipedia.org/wiki/List_of_Falcon_9_and_Falcon_Heavy_launches) rocket carrying FrontierSat launched. The [CAS500-2 mission](https://www.spacex.com/launches/cas500-2), a rideshare with 45 satellites total, was SpaceX flight #635.
+    * FrontierSat was manifested by ExoLaunch. Exolaunch manifested 24 out of 45 payloads/satellites on this Falcon 9 mission.
 * **2026-05-03 02:17:19 -06:00** - FrontierSat was deployed and powered on.
     * Timestamp derived based on EPS uptime from first received beacon packet via SatNOGS.
 * **2026-05-03 03:44:11 -06:00** - First beacon observed via the SatNOGS network. FrontierSat confirmed operational on-orbit.
