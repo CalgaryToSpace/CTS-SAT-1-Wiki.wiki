@@ -2,6 +2,13 @@ CTS-SAT-1 mission operations are carried out by members of the CalgaryToSpace te
 
 Mission operations encompass the planning and execution of telecommand scheduling, operating the satellite during overpasses, system commissioning (especially of the ADCS), and decisions related to scientific data collection.
 
+## Satellite Identity
+
+* NORAD ID: 69015
+* International Designator (COSPAR ID): 26100AM or 2026-100AM
+* Registered Satellite Name: FRONTIERSAT
+* SatNOGS Satellite ID: [GGCH-4346-1583-9419-5634](https://db.satnogs.org/satellite/GGCH-4346-1583-9419-5634/)
+
 ## Milestones
 
 Timestamps are generally +/- 15 minutes, especially for actions completed during overpasses. Most UTC timestamps are derived precisely from SatNOGS data. This list includes events that range from fun (see: first emoji downlinked) to exciting (see: first image captured) to brutally honest (see: first filesystem anomaly).
