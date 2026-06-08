@@ -1,4 +1,4 @@
-While operating the satellite, we're learning a ton! We aim to document many of these lessons
+While operating the satellite, we're learning a ton! We aim to document many of these lessons.
 
 ## Firmware: What's worked well
 
