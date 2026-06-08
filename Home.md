@@ -49,6 +49,7 @@ CTS-SAT-1 is CalgaryToSpace's first satellite: a loaf-of-bread-sized 3U satellit
   - [[General Lessons Learned]]
   - [[Lessons Learned From Manufacturing A 3U Frame]]
   - [[Lessons from Final AIT]]
+  - [[Lessons Learned During Operations]]
 
 ## Images
 
