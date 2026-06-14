@@ -28,3 +28,4 @@
   - [[General Lessons Learned]]
   - [[Lessons Learned From Manufacturing A 3U Frame]]
   - [[Lessons from Final AIT]]
+  - [[Lessons Learned During Operations]]
