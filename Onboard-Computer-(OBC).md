@@ -9,6 +9,7 @@ The following are the GitHub Repos for the OBC:
 
 The OBC is centered about an STM32L4R5 microcontroller running custom firmware, written in C.
 
+The OBC launched on FrontierSat is OBC Rev 1.4.
 
 ## Features
 
@@ -17,6 +18,15 @@ The OBC is centered about an STM32L4R5 microcontroller running custom firmware, 
 * RF switch, controlled by firmware, to select between Dipole Antenna A and Dipole Antenna B (plus associated RF connectors)
 * RS-422 transceiver for interfacing with the MPI payload
 
+## Errata
+
+The following defect(s) were noted after-the-fact on the Rev 1.4 OBC flown on FrontierSat.
+
+### HSE Clock Output Capacitor
+
+The only known defect on OBC Rev 1.4 on FrontierSat is that the High-Speed External Clock (HSE) has a 15 pF capacitor placed on the net from the TXCO's output to the STM32's clock input. The TXCO (Temperature-Compensated Crystal Oscillator) has a rated max output load of 15 pF; thus, a 15 pF capacitor plus the STM32's capacitance exceeds the max rating. An ideal fix would be to remove the capacitor, or replace it with an appropriate capacitor (e.g., 1 pF <= C <= 5 pF). The design error was only noticed after AI&T and vibration testing, and thus required a software remediation.
+
+As a remediation, the STM32 boots up using its High-Speed Internal (HSI) clock, then switches to HSE upon issuing a telecommand. The HSE clock appears to work fine, but there was a fear that it would fail partway through the mission due to overloading. If the HSE fails, then the STM32's independent watchdog will cause a reboot, which resets the system clock source to the HSI oscillator.
 
 ## Mission Requirements/Constraints
 
