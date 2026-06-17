@@ -60,7 +60,6 @@ Below is a non-exhaustive list of some of the electrical tests done on the PCB. 
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | OBC-1 | The OBC shall interface with the MPI. | Payload operated through ground commands relayed by OBC. | Testing | Try all commands, echo from MPI to confirm | A | MOP-1, MOP-2, MOP-4 | Power |   | Y |
 | OBC-2 | The OBC shall program the MPI with updated flight software. | This is necessary to allow any firmware updates to the MPI. | Demonstration |  
- | B |   |   |   | Maybe (Unclear) |
 | OBC-3 | The OBC shall verify that flight software uploaded from the ground is not corrupted. | This will ensure that the correct code is uploaded and that it has not been corrupted. |   |   | B | MOP-1 through MOP-8 |   | What might go wrong without CRC? | Y |
 | OBC-4 | The OBC shall have sufficient storage for software, redundant software and data. | Required to operate payloads and collect science data. |   | | A | MOP-1 to MOP-8, MOP-10 |   |   | Y |
 | OBC-5 | The OBC shall interface with the ADCS | The mission requires control of the satellite's altitude from the ground. Manual adjustments will be made via commands to be received & relayed by the OBC. | Testing | Try all needed commands to see if they are successfully received. | A | MOP-1 to MOP-3, MOP-6 to MOP-8 | Power |   | Y |
