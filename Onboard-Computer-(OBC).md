@@ -28,6 +28,32 @@ The only known defect on OBC Rev 1.4 on FrontierSat is that the High-Speed Exter
 
 As a remediation, the STM32 boots up using its High-Speed Internal (HSI) clock, then switches to HSE upon issuing a telecommand. The HSE clock appears to work fine, but there was a fear that it would fail partway through the mission due to overloading. If the HSE fails, then the STM32's independent watchdog will cause a reboot, which resets the system clock source to the HSI oscillator.
 
+## Manufacturing
+
+### PCB Order
+
+The OBC flown on FrontierSat (Rev. 1.4) was manufactured and factory-assembled by 7PCB. It has 6 layers. It was assembled with lead-free solder.
+
+The board has impedance control for 50 ohm RF traces (single-ended) and 100 ohm differential RS-422 traces. All passives are rated to the AEC-Q200 standard.
+
+Previous revisions of the PCB were ordered from JLCPCB using their JLC04161H-2116A stackup configuration. Rev 1.4, ordered from 7PCB, used a stackup based on that JLCPCB configuration.
+
+### Post-Order Addition (Conformal Coating)
+
+After receiving the PCBA (assembled PCB) from 7PCB, the PCB was coated in a conformal coating of sorts to prevent "tin whiskers", a risk of prolonged exposure to the vacuum of space. The PCB was at risk of tin whiskers because it was assembeld using lead-free tin solder at 7PCB, due to cost and timeline constraints. While there are likely more official conformal coatings, we used the available 3M 2216 Gray epoxy used everywhere else on the satellite, and coated all exposed leads and solder points on the OBC.
+
+### Post-Order Testing
+
+Below is a non-exhaustive list of some of the electrical tests done on the PCB. Note that far more exhaustive integration-style testing was done which relied heavily on the firmware and interfacing with the actual subsystems. A full test plan (far more detailed than the description here) was created and executed in the testing of the OBC. 
+
+1. Impedance check on the RF traces through the RF switch.
+2. RF isolate checks on the RF switch.
+3. Flashed minimal "blinky" and "hello world" programs with internal HSI clock.
+4. Flashed minimal "blinky" and "hello world" programs with the external HSE clock. The HSE clock was probed with an oscilloscope to validate its waveform.
+5. UART communication into a USB-to-UART converter, sending a "hello world"-type message, for each UART port.
+6. Probed the LSE (Low-Speed External) oscillator
+7. By the point we completed board bring-up testing on OBC Rev 1.4, the bulk of the firmware was complete. Most telecommands involving communication to other subsystems were executed and validated (e.g., fetching the flash module version ID, fetching the GNSS version ID, etc.). Communication lines were probed with a scope to confirm waveform shape.
+
 ## Mission Requirements/Constraints
 
 | OBC | Requirement Description | Rationale | Verification Methods (Inspection, Analysis, Demonstration, Testing) | Verification Description | AIT Phase | Supports | Supported By | Notes |Automated Software Testing |
