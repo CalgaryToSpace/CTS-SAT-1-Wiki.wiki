@@ -39,4 +39,12 @@ Above all, this list aims to capture general power and orbit-affecting events ex
 * **2026-06-02 07:05:16 -00:00** - First GNSS timestamp collected to a file (GPS time `2421,198334.004`, collected into `gnss_data/20260602.gnss`). The rest of the GNSS file contains `RXSTATUSEVENTA` logs from the GNSS with error message `"<15% available SVs tracked well"`.
 * **2026-06-05 21:38:19 -00:00** - First GNSS `BESTXYZA` packet received via SatNOGS! With the satellite still tumbling, reliable GNSS fixes are sporadic. This datum indicates the satellite's speed is 7686.501 m/s.
 * **2026-06-07 00:46 -06:00** - Uplinked commands for the first ADCS detumbling actions.
-* **2026-06-07 09:33:10 -00:00** - ADCS entered the "detumbling" control mode (with a 10 minute timeout). With roll rates already at \<1 degree/s, it is highly likely that this had no functional effect on the satellite, but was an important step in the ADCS commissioning progression.
+* **2026-06-07 09:33:10 -00:00** - ADCS entered the "detumbling" control mode (with a 10 minute timeout). With roll rates already at \<1 degree/s, it is likely that this had no functional effect on the satellite, but was an important step in the ADCS commissioning progression. As detumbling mode attempts to put the satellite into a Y-Thomson, however, it is probable that the spacecraft remained in a Y-Thomson spin thereafter.
+    * `adcs_attitude_control_mode(1,600)`
+* **2026-06-11 01:01:00 -06:00** - Activated ADCS control mode 2 (Y-Thomson spin) for 600 seconds.
+    * `adcs_attitude_control_mode(2,600)`
+    * This action was also done later at 2026-06-15T21:32:10Z, 2026-06-19T21:45:40Z, 2026-06-19T21:45:40Z, 2026-06-21T08:09:40Z. 
+* **2026-06-12 09:32:58 -00:00** - First high-quality GNSS position data (`SOL_COMPUTED` status) was downlinked.
+* **2026-06-17 07:55:54 -00:00** - First GNSS time sync operation (GNSS time used to update the OBC's time, which was then synced to the EPS). Worked on the first attempt!
+* **2026-06-24 21:41:40 -00:00** - The ADCS was commanded to enter a Y-Thomson spin persistently (semi-permanently).
+    * `adcs_attitude_control_mode(2,0)`
