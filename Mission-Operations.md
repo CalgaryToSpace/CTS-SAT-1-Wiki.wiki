@@ -51,5 +51,5 @@ Above all, this list aims to capture general power and orbit-affecting events ex
 * **2026-06-25 23:19 -06:00:** Established that we can uplink at elevation angles as low as 2.0 deg +/-0.3 deg with 30W uplink power.
 * **2026-06-26 07:01:16 -00:00:** First GNSS data collected and downlinked from outside of the SatNOGS coverage area. The data was stored to a file and downlinked once in the coverage area.
 * **2026-06-27 11:15 -06:00:** Downlinking the first camera image began (captured back on 2026-06-01).
-* **2026-06-28 23:53 -06:00:** Finished downlinking the remaining chunks of the first camera image (captured back on 2026-06-01). Image was reconstructed on 2026-06-29, and showed that the boom had not deployed!
+* **2026-06-28 23:53 -06:00:** Finished downlinking the remaining chunks of the first camera image (captured back on 2026-06-01). Image was reconstructed on 2026-06-29, and showed that the boom had not deployed during the launch (success). 
 * **2026-06-30 11:50 -06:00:** New record for max telecommands uplinked in one overpass (630 commands).
