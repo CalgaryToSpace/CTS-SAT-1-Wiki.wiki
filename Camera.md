@@ -2,7 +2,22 @@
 
 The camera is part of both experiments on CTS-SAT-1: the boom and the MPI.
 
-**Model**: [SkyFox piCAM Flight Model](https://www.skyfoxlabs.com/product/27-picam)
+## Specifications
+
+* **Model:** [SkyFox piCAM Flight Model](https://www.skyfoxlabs.com/product/27-picam)
+    * Datasheet: https://www.skyfoxlabs.com/pdf/piCAM_Datasheet_rev_A_2025.pdf
+* **Resolution:** VGA resolution (640×480px), JPEG data output
+* **Field-of-View:** 60 degrees (diagonal)
+* **Filter:** IR Cut Filter
+* **Power consumption:** 315 mW (typical), 3.3 V @ 25°C
+
+### Derived Specifications
+
+Considering an orbit altitude of 500 ± 10 km, the following earth observation statistics can be derived:
+
+* **Ground Sample Distance (GSD):** 710 ± 20 m/px
+* **Swath (diagonal):** 570 ± 19 km
+* **Swath (any orientation):** 646 ± 125 km
 
 ## Purpose
 
