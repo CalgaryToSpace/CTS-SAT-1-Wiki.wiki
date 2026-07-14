@@ -23,6 +23,7 @@ Above all, this list aims to capture general power and orbit-affecting events ex
 * **2026-05-10 11:59 -06:00** - First successful telecommand uplinks.
 * **2026-05-10 12:32 -06:00** - More successful telecommand uplinks. Successfully set the message in the beacon packets to "Happy Mother's Day from CTS FrontierSat". Successfully synced the satellite's time via radio telecommand.
 * **2026-05-11 12:13 -06:00** - Used a telecommand to reboot the EPS in attempt to fix the battery/solar panel reporting glitch.
+* **2026-05-12 18:00:03 -00:00:** First self-check on record in orbit (no failures).
 * **2026-05-22 11:52 -06:00** - Enabled ADCS power for the first time, and stored angular rates to a file.
 * **2026-05-24 06:37:45 -00:00** - First telecommand response downlink received via SatNOGS.
 * **2026-05-26 12:11 -06:00** - Installed the [T/R Switch PCB, Rev 1](https://github.com/CalgaryToSpace/CTS-Ground-Station-UHF-Antenna-Switch) in the control room and successfully uplinked command(s) through it.
@@ -51,5 +52,6 @@ Above all, this list aims to capture general power and orbit-affecting events ex
 * **2026-06-25 23:19 -06:00:** Established that we can uplink at elevation angles as low as 2.0 deg +/-0.3 deg with 30W uplink power.
 * **2026-06-26 07:01:16 -00:00:** First GNSS data collected and downlinked from outside of the SatNOGS coverage area. The data was stored to a file and downlinked once in the coverage area.
 * **2026-06-27 11:15 -06:00:** Downlinking the first camera image began (captured back on 2026-06-01).
-* **2026-06-28 23:53 -06:00:** Finished downlinking the remaining chunks of the first camera image (captured back on 2026-06-01). Image was reconstructed on 2026-06-29, and showed that the boom had not deployed during the launch (success). 
+* **2026-06-28 23:53 -06:00:** Finished downlinking the remaining chunks of the first camera image (captured back on 2026-06-01). Image was reconstructed on 2026-06-29, and showed that the boom had not deployed during the launch (success).
+* **2026-06-29 05:59:08 -00:00:** New record for longest satellite uptime at 4 days, 0 hours (+/- 1 percent).
 * **2026-06-30 11:50 -06:00:** New record for max telecommands uplinked in one overpass (630 commands).
