@@ -22,7 +22,7 @@ Above all, this list aims to capture general power and orbit-affecting events ex
 * **2026-05-03 03:44:11 -06:00** - First beacon observed via the SatNOGS network. FrontierSat confirmed operational on-orbit.
 * **2026-05-10 11:59 -06:00** - First successful telecommand uplinks.
 * **2026-05-10 12:32 -06:00** - More successful telecommand uplinks. Successfully set the message in the beacon packets to "Happy Mother's Day from CTS FrontierSat". Successfully synced the satellite's time via radio telecommand.
-* **2026-05-11 12:13 -06:00** - Used a telecommand to reboot the EPS in attempt to fix the battery/solar panel reporting glitch.
+* **2026-05-11 12:13 -06:00** - Used a telecommand to reboot the EPS in attempt to fix the battery/solar panel reporting glitch/anomaly, where the EPS reports 0 battery voltage and 0 solar panel voltage/current until rebooted. Issue onset is after 8-48 hours of EPS uptime.
 * **2026-05-12 18:00:03 -00:00:** First self-check on record in orbit (no failures).
 * **2026-05-22 11:52 -06:00** - Enabled ADCS power for the first time, and stored angular rates to a file.
 * **2026-05-24 06:37:45 -00:00** - First telecommand response downlink received via SatNOGS.
