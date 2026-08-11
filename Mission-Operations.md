@@ -9,7 +9,7 @@ Mission operations encompass the planning and execution of telecommand schedulin
 * Registered Satellite Name: FRONTIERSAT
 * SatNOGS Satellite ID: [GGCH-4346-1583-9419-5634](https://db.satnogs.org/satellite/GGCH-4346-1583-9419-5634/)
 
-## Milestones
+## Milestones/Events
 
 Timestamps are generally +/- 15 minutes, especially for actions completed during overpasses. Most UTC timestamps are derived precisely from SatNOGS data. This list includes events that range from fun (see: first emoji downlinked) to exciting (see: first image captured) to brutally honest (see: first filesystem anomaly).
 
@@ -62,3 +62,12 @@ Above all, this list aims to capture general power and orbit-affecting events ex
 * **2026-07-07 20:37:16 -00:00:** - First confirmation of a successful file transfer off of the ADCS SD card (910 bytes of telemetry).
 * **2026-07-12 21:08:22 -00:00** - First `bulk_downlink_start` blob usage (downlinking camera image) was successful. This executable "blob" patched a [bug](https://github.com/CalgaryToSpace/CTS-SAT-1-OBC-Firmware/issues/653) in the firmware related to bulk downlinking files. It demonstrates the team's ability to add new non-trivial features and bug fixes by new custom code additions on-orbit.
 * **2026-07-13 12:15 -06:00** - First successful firehose-mode GNSS data collection and downlink.
+* **2026-07-16 06:44:00 -00:00** - Applied a new ADCS magnetometer calibration configuration.
+* **2026-07-16 06:46:00 -00:00** - ADCS began spinning from its naturally-detumbled state up to a rate of 270 deg/s over approximately 90 minutes. Cause related to bad magnetometer calibration/configuration while continuing on to the next ADCS estimation mode (magnetometer with pitch estimation).
+* **2026-07-20 17:40:30 -00:00** - First good earth-facing camera image! The image shows blocks of ice in the Arctic Ocean.
+* **2026-07-21 17:23:00 -00:00** - First MPI data recording started (duration: 2.0 minutes).
+* **2026-07-21 20:40:04 -00:00** - First MPI data recording downlinked and assembled.
+* **2026-08-06 18:15:00 -00:00** - First good image of the curvature of the earth! Image includes the blue airglow around the edge of the earth - a nice touch added in photoshop to throw off the flat-earthers.
+* **2026-08-05 18:36:20 -00:00** - First attempt to deploy ADCS magnetometer failed. Deployment time: 2 seconds.
+* **2026-08-06 05:59:20 -00:00** - Second attempt to deploy ADCS magnetometer failed. Deployment time: 5 seconds.
+* **2026-08-07 17:56:20 -00:00** - Third attempt to deploy ADCS magnetometer failed. Deployment time: 10 seconds.
