@@ -13,6 +13,14 @@ The Attitude Determination & Control System is used to determine and control the
 |---|---|
 | Sun/Zenith | Opposite Pin Header |
 
+## Fine Zenith/Nadir Cameras
+
+* Camera 1: Zenith-pointing sun-tracking camera
+    * Sun shows as a tiny dot
+* Camera 2: Nadir-pointing earth-tracking camera
+    * Earth shows as massive (most of the frame)
+    * Camera can see magnetometer and DCLB boom deployed
+
 ## Coarse Sun Sensor Mappings
 
 The Coarse Sun Sensors (CSS) are epoxied onto every face of the satellite, with some faces having two sensors.
