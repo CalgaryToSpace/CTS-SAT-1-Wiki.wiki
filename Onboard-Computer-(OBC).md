@@ -54,6 +54,12 @@ Below is a non-exhaustive list of some of the electrical tests done on the PCB. 
 6. Probed the LSE (Low-Speed External) oscillator
 7. By the point we completed board bring-up testing on OBC Rev 1.4, the bulk of the firmware was complete. Most telecommands involving communication to other subsystems were executed and validated (e.g., fetching the flash module version ID, fetching the GNSS version ID, etc.). Communication lines were probed with a scope to confirm waveform shape.
 
+## Feature: RF Switch
+
+The RF switch is designed to pick the "best" of the two orthoganal dipole antennas on the satellite. By default, the firmware controls it to toggle between each antenna every 20 seconds.
+
+[SatNOGS Observation 15011710](https://network.satnogs.org/observations/15011710/) shows nominal operation of the switch in its default control state (toggle every 20 seconds). During that observation, the satellite executes a continuous data downlink, while in such an attitude that one antenna communicates strongly/clearly with that ground station, whereas the other antenna is notably weaker. As a result, clear bands form in the waterfall, alternating every 20 seconds. 
+
 ## Mission Requirements/Constraints
 
 | **ID** | **Requirement Description**                                                                                                                   | **Rationale**                                                                                                                                               | **Verification Methods** | **Verification Description**                                                                        | **Supported Requirements**           |
