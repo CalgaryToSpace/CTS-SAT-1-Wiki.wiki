@@ -22,9 +22,9 @@ Considering an orbit altitude of 500 ± 10 km, the following earth observation s
 
 ### Derived Specifications (Sensor)
 
-* **Pixel pitch:** Perhaps approx. 5.55 um x 5.55 um
-* **Focal length:** Perhaps approx. 3.6-4.0 mm
-* **F-stop:** Perhaps approx. f/2.5 (range: f/2.0–f/2.8)
+* **Pixel pitch:** Perhaps 5.55 um x 5.55 um
+* **Focal length:** Perhaps 3.6-4.0 mm
+* **F-stop:** Perhaps f/2.5 (range: f/2.0–f/2.8)
 
 ## Purpose
 
