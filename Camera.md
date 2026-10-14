@@ -19,6 +19,7 @@ Considering an orbit altitude of 500 ± 10 km, the following earth observation s
 * **Ground Sample Distance (GSD):** 710 ± 20 m/px
 * **Swath (diagonal):** 570 ± 19 km
 * **Swath (any orientation):** 646 ± 125 km
+* **"Auroral" Sample Distance (GSD, but with the "ground" at 200 km):** 450 ± 50 m/px
 
 ### Derived Specifications (Sensor)
 
