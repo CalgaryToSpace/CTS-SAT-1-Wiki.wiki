@@ -12,13 +12,19 @@ The camera is part of both experiments on CTS-SAT-1: the boom and the MPI.
 * **Filter:** IR Cut Filter
 * **Power consumption:** 315 mW (typical), 3.3 V @ 25°C
 
-### Derived Specifications
+### Derived Specifications (Orbit)
 
 Considering an orbit altitude of 500 ± 10 km, the following earth observation statistics can be derived:
 
 * **Ground Sample Distance (GSD):** 710 ± 20 m/px
 * **Swath (diagonal):** 570 ± 19 km
 * **Swath (any orientation):** 646 ± 125 km
+
+### Derived Specifications (Sensor)
+
+* **Pixel pitch:** Perhaps approx. 5.55 um x 5.55 um
+* **Focal length:** Perhaps approx. 3.6-4.0 mm
+* **F-stop:** Perhaps approx. f/2.5 (range: f/2.0–f/2.8)
 
 ## Purpose
 
