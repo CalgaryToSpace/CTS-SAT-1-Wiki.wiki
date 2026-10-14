@@ -8,6 +8,7 @@ The camera is part of both experiments on CTS-SAT-1: the boom and the MPI.
     * Datasheet: https://www.skyfoxlabs.com/pdf/piCAM_Datasheet_rev_A_2025.pdf
 * **Resolution:** VGA resolution (640×480px), JPEG data output
 * **Field-of-View:** 60 degrees (diagonal)
+* **Focus:** Fixed, factory-set to infinity
 * **Filter:** IR Cut Filter
 * **Power consumption:** 315 mW (typical), 3.3 V @ 25°C
 
