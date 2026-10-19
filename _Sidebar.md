@@ -17,6 +17,7 @@
 ### CTS-SAT-1 Miscellaneous Pages
 
   - [[Mission Operations]]
+  - [[Overall CTS-SAT-1 Properties]]
   - [[Manufacturing]] - Structural
   - [[Thermal Modelling]]
   - [[Vibe Test]]
