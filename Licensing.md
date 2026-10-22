@@ -6,9 +6,9 @@ The following organizations are involved in Canadian CubeSat licensing. They are
 
 - **GAC** = Global Affairs Canada
 - **ISED** = Innovation, Science and Economic Development Canada
+- **ITU** = International Telecommunication Union
 - **IARU** = International Amateur Radio Union
 - **RAC** = Radio Amateurs of Canada
-- **ITU** = International Telecommunication Union
 
 ## Licences Obtained
 
