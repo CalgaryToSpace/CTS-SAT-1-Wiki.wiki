@@ -56,3 +56,7 @@ The following is the list of licences obtained, in roughly chronological order. 
     - Two approximately-1h-long exams required.
     - At least one person will need these certifications from the very start of the applications. Aim to have 5-10 certified operators by your satellite's launch date.
     - Contact your local HAM club to schedule the exams.
+
+## Helpful Guides and References
+
+- IARU's "Amateur Satellites Short Info Paper": https://www.iaru.org/wp-content/uploads/2019/12/short_info_paper.pdf
