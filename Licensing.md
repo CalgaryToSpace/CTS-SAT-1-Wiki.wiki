@@ -55,8 +55,10 @@ The following is the list of licences obtained, in roughly chronological order. 
     - All FrontierSat operators require Advanced amateur radio licences, due to the remote nature of the station operation.
     - Two approximately-1h-long exams required.
     - At least one person will need these certifications from the very start of the applications. Aim to have 5-10 certified operators by your satellite's launch date.
+    - Training material is available from lots of sources. One of the best free options is: https://www.clares.ca/en (then click "Basic Course").
     - Contact your local HAM club to schedule the exams.
 
 ## Helpful Guides and References
 
 - IARU's "Amateur Satellites Short Info Paper": https://www.iaru.org/wp-content/uploads/2019/12/short_info_paper.pdf
+- Amateur Radio Training (free, online): https://www.clares.ca/en
