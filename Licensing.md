@@ -14,6 +14,9 @@ The following organizations are involved in Canadian CubeSat licensing. They are
 
 The following is the list of licences obtained, in roughly chronological order. Dates refer specifically to the FrontierSat applications.
 
+- **Canadian Controlled Goods Program (CGP)**
+    - Involves certifying the cleanroom and/or whatever workspace(s) the satellite is being assembled in.
+    - Potentially most important for CGP-controlled items like certain GNSS receivers.
 - **Radio Amateurs of Canada (RAC) - Endorsement**
     - Approx Date: 2021-08-24
     - Submit their Endorsement Request form to obtain the endorsement.
@@ -36,6 +39,18 @@ The following is the list of licences obtained, in roughly chronological order. 
     - Once launch details are finalized, the application is updated/renewed/activated.
     - Effective Date: 2026-02-03
 - **GAC's RSSSA (Remote Sensing Space Systems Act)**
+    - This permit is required for satellites containing imaging systems (e.g., cameras, ADCS fine sun sensors, ADCS fine nadir sensors, etc.).
+    - Date Approved: 2025-11-26
+    - Details of this application were confirmed/revised post-launch in 2026-06. GAC was very cooperative as we updated details, learning as we went.
+- **Export Permit** or similar
+    - CTS-SAT-1 launched from the US, and required a permit to export from the US and bring to the US.
+    - This permit was obtained within a week of departure to deliver the satellite to ExoLaunch (our launch provider).
+    - This permit was obtained from a Government of Canada website.
+    - This permit required a list of the cost of every item within the satellite. Assemble that list sooner rather than later.
+- **Event: Satellite Launched** on 2026-05-03
+    - Not a specific licence, but included for chronological completeness.
+- **GAC's RSSSA - Follow-up Notification - "Satellite Becoming Operational"**
+    - Date Sent: 2026-06-25
 - **Canadian amateur radio licences (per-person)**
     - All FrontierSat operators require Advanced amateur radio licences, due to the remote nature of the station operation.
     - Two approximately-1h-long exams required.
