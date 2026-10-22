@@ -24,10 +24,14 @@ The following is the list of licences obtained, in roughly chronological order. 
 - **IARU Amateur Satellite Frequency Coordination Request**
     - Submitted Date: 2021-10-18
     - Approval Date: 2022-01-27
+    - IARU Coordination (live): https://iaru.amsat-uk.org/formal_detail.php?serialnum=831
+    - IARU Coordination (archive.org): https://web.archive.org/web/20260514224040/https://iaru.amsat-uk.org/formal_detail.php?serialnum=831
 - **ITU's Advance Publication Information (API)**
     - Reference ID: CAN2022-54386
-    - Approval Date: 2022-10-04 or 2022-04-10 (unclear)
+    - Notice ID: 122545249
+    - Approval Date: 2022-10-04
     - Submission appears to be a Microsoft Access database file.
+    - ITU Notification: https://www.itu.int/itu-r/space/apps/public/spaceexplorer/networks-explorer/space-stations/dashboard/non-plans/CTS%20SAT1/122545249
 - **Frequency Coordination Reply Letters**
     - Some countries reported conflicting frequency coordination.
     - Maybe optional: In 2023, we sent replies to many of these nation states.
