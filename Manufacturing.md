@@ -127,7 +127,6 @@ Please note that the width and height of the material are other important factor
 | [10 mm](https://www.mcmaster.com/products/metals/aluminum~/multipurpose-6061-aluminum-sheets-and-bars-7/shape~sheet-and-bar/thickness~3-16/thickness~0-1875/thickness~1-16/thickness~0-0625/thickness~10-000-mm/thickness~10-mm/) |  |  |
 | [20 mm](https://www.mcmaster.com/products/metals/aluminum~/multipurpose-6061-aluminum-sheets-and-bars-7/shape~sheet-and-bar/thickness~3-16/thickness~0-1875/thickness~1-16/thickness~0-0625/thickness~20-000-mm/thickness~20-mm/) |  |  |
 | [25 mm](https://www.mcmaster.com/products/metals/aluminum~/multipurpose-6061-aluminum-sheets-and-bars-7/shape~sheet-and-bar/thickness~3-16/thickness~0-1875/thickness~1-16/thickness~0-0625/thickness~25-000-mm/thickness~25-mm/) |  |  |
-| Test |  |  |
 ***
 
 ## Additiona Information for CalgaryToSpace Members
