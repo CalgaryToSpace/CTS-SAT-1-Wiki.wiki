@@ -15,16 +15,16 @@ The design of the in-house solar panels is documented in: https://github.com/Cal
 ## Solar Panel Placements
 
 - Nadir Face
-    - 2U COTS panel
-- Orbit-Normal
-    - 2U COTS solar panel
-    - 1.25U in-house solar panel
-- Orbit-Antinormal
-    - 2U COTS solar panel
-    - 1.25U in-house solar panel
+    - 2U COTS panel (MPPT CH3 via EPS-J303)
+- Orbit-Normal (Opposite to Stack Pin Header face)
+    - 2U COTS solar panel (MPPT CH1 via EPS-J11_CH1)
+    - 1.25U in-house solar panel (MPPT CH0 via EPS-J11 CH0, chained)
+- Orbit-Anti-Normal (Stack Pin Header face)
+    - 2U COTS solar panel (MPPT CH3 via EPS-J403)
+    - 1.25U in-house solar panel (MPPT CH0 via EPS-J11 CH0, chained)
 - Zenith Face
-    - 2U COTS solar panel
-    - 1.0U in-house solar panel
+    - 2U COTS solar panel (MPPT CH2 via EPS-J11_CH2)
+    - 1.0U in-house solar panel (MPPT CH0 via EPS-J11 CH0, chained)
 
 ## Operating the Solar Panels
 
