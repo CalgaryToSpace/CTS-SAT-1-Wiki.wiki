@@ -29,8 +29,8 @@ The Coarse Sun Sensors (CSS) are epoxied onto every face of the satellite, with 
 |---|---|---|---|---|
 | 1 | +X  | +Z | MPI faceplate | Toward Nadir side
 | 2 | +X  | +Z | MPI faceplate | Toward Zenith side
-| 3 | -Y | +X | Stack Pin Header face | Only one CSS on face |
-| 4 | +Y | -X | Opposite to Stack Pin Header face | Only one CSS on face |
+| 3 | -Y | +X | Stack Pin Header face (orbit-anti-normal) | Only one CSS on face |
+| 4 | +Y | -X | Opposite to Stack Pin Header face (orbit-normal) | Only one CSS on face |
 | 5 | -Z | +Y | Sun/Zenith face | CSS placed closest to Antennas |
 | 6 | -X  | -Z | Antenna face | Inner-most CSS, closest to the center of the face |
 | 7 | +Z | -Y | Boom/Nadir face | Only one CSS on face |
