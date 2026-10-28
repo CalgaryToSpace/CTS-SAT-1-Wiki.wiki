@@ -1,11 +1,32 @@
 # The Solar Panels
 
-The Solar Panels are what power our satellite while it's in sunlight. The following are its respective GitHub Repos:
+The Solar Panels are what power our satellite while it's in sunlight.
 
-  * https://github.com/CalgaryToSpace/CTS-Solar-Panel-Load-Tester
-  * https://github.com/CalgaryToSpace/CTS-SAT-1-Solar-Panels
+The design of the in-house solar panels is documented in: https://github.com/CalgaryToSpace/CTS-SAT-1-Solar-Panels.
 
-## Powering the Solar Panels
+## Solar Panel Models
+
+- 4x 2U COTS SpaceMinds panels
+- 2x 1.0U in-house panels
+- 1x 1.25U in-house panels
+
+**Why so many solar panels?** The EPS has a maximum solar panel voltage rating of 15V on each channel. Proper 3U panels (with cells in series) were slightly above the limit at $V_{oc}$; thus, the team opted to build and test in-house solar panels out of an abundance of caution (to avoid exceeding the rating).
+
+## Solar Panel Placements
+
+- Nadir Face
+    - 2U COTS panel
+- Orbit-Normal
+    - 2U COTS solar panel
+    - 1.25U in-house solar panel
+- Orbit-Antinormal
+    - 2U COTS solar panel
+    - 1.25U in-house solar panel
+- Zenith Face
+    - 2U COTS solar panel
+    - 1.0U in-house solar panel
+
+## Operating the Solar Panels
 
 The EPS uses maximum power point tracking (MPPT) to operate the solar panels at their maximum power point. The maximum power point is determined by a P-V (power-voltage) graph. 
 
