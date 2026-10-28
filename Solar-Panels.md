@@ -87,11 +87,3 @@ There is more detail about the theory involved in the theory behind simulating  
 
 These parameters are not easily found about solar panels, however there are algorithms to find these values based on readily avaible values found in solar panel datasheets. More information about such a algorithm and the specifics of using LT spice to simulate a solar panel are found in this video: https://www.youtube.com/watch?v=ox0UtYe4owI&t=240s
 
-# Stack and Not Stack Solar Panels 
-|Pin Header Side|  |
-|---|---|
-|MPPT CH4 | Connector on EPS located on Nadir | 
-
-|Non-Pin Header Side|  |
-|---|---|
-| MPPT CH1 | Connector right underneath solar panel on "non-pin header side" |
