@@ -14,6 +14,7 @@ The solar panels connect to the Power Conditioning Unit (PCU) of the EPS. The PC
 
 - MPPT CH0
     - Connected to in-house solar panels (3 separate 1U panels) via Harness 18 (chained)
+    - The 3x in-house solar panels are connected in parallel to the MPPT channel.
     - EPS-side connector: J11_CH0
 - MPPT CH1
     - Connected to 2U COTS Panel on the face "opposite the stack header" via Harness 4A
