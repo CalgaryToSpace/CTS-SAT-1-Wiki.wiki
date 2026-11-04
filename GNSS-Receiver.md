@@ -3,6 +3,37 @@ The GNSS System determines the position of the satellite and current UTC time.
 
 **Model:** NovAtel OEM 719
 
+## NovAtel OEM 719 Model Info
+
+The flight model on-orbit has the following version info (fetched by `log versiona once`):
+```
+#VERSIONA,COM1,0,36.5,FREEWHEELING,2443,286277.218,02488000,3681,17402;2,GPSCARD,"FDNLNNCBEH","SERIAL_NUMBER_REDACTED","OEM719A-1.11-H","OM7MH0902RH0000","OM7BR0301RH0000","2024/Mar/18","14:35:39",OEM7FPGA,"","","","OMV070100RN0000","","",""
+```
+
+Decoded, these versions correspond to:
+
+* **Model:** FDNLNNCBEH
+    - **F**: GPS + GLONASS + Galileo + BeiDou
+    - **D**: Dual-frequency
+    - **N**: Single antenna (no dual-antenna activation)
+    - **L**: Single Point + DGPS only (no PPP, no RTK)
+    - **N**: No ALIGN heading
+    - **N**: Unused/none
+    - **C**: 100 Hz data rate
+    - **B**: Base-station corrections + raw measurements output
+    - **E**: Interference mitigation enabled
+    - **H**: Likely high-speed, uncertain
+* **Hardware Version:** OEM719A-1.11-H
+* **Software Version:** OM7MH0902RH0000
+* **Boot Version:** OM7BR0301RH0000
+* **Compiled At:** 2024-03-18 14:35:39
+
+Note that the engineering model is a different model than the flight model, and has different band tracking capabilities, as well as different default power consumption.
+
+## Specifications
+
+- Nominal power usage (measured, GNSS + LNA): 2.0 W
+
 ## DMC3 Daughterboard Connection
 
 The DMC3 daughterboard hosts the GNSS receiver and the AX100 UHF transceiver.
