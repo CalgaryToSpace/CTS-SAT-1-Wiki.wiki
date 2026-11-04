@@ -39,7 +39,7 @@ CTS-SAT-1 is CalgaryToSpace's first satellite: a loaf-of-bread-sized 3U satellit
 ### CTS-SAT-1 Miscellaneous Pages
 
   - [[Mission Operations]]
-  - [[Overall CTS-SAT-1 Properties]]
+  - [Overall CTS-SAT-1 Properties](Overall-CTS%E2%80%90SAT%E2%80%901-Properties)
   - [[Manufacturing]] - Structural
   - [[Thermal Modelling]]
   - [[Vibe Test]]
