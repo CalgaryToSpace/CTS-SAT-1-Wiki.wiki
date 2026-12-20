@@ -13,9 +13,10 @@ The OBC launched on FrontierSat is OBC Rev 1.4.
 
 ## Features
 
+* 4x MT29F1G01ABAFDSF 1Gib (128MiB) flash memory chips
 * Picoblade connectors to most other subsystems
 * Temperature sensor
-* RF switch, controlled by firmware, to select between Dipole Antenna A and Dipole Antenna B (plus associated RF connectors)
+* RF switch, controlled by firmware, to select between Dipole Antenna A and Dipole Antenna B
 * RS-422 transceiver for interfacing with the MPI payload
 
 ## Errata
